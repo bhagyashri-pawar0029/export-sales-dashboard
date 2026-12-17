@@ -17,7 +17,7 @@ Tracks revenue, net profit, margin, on-time delivery and wastage for horticultur
 - **DAX:** revenue, net profit, margin %, wastage %, on-time %, month-on-month and YTD revenue.
 - **Visuals:** KPI cards, monthly trend, profit by country and product, delay table.
 
-![Power Query steps](screenshots/02-power-query-steps.png)
+
 
 ## Profit formula
 `Net Profit = Revenue - Product Cost - Freight - Delay Penalty`
