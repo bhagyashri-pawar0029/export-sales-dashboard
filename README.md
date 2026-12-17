@@ -4,7 +4,7 @@ Tracks revenue, net profit, margin, on-time delivery and wastage for horticultur
 
 **Live dashboard:** https://bhagyashri-pawar0029.github.io/export-sales-dashboard/
 
-![Dashboard overview](screenshots/01-overview.png)
+[View the live dashboard](https://bhagyashri-pawar0029.github.io/export-sales-dashboard/)
 
 ## Questions it answers
 - Which products and countries earn the most profit?
