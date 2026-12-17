@@ -1,0 +1,511 @@
+﻿Shipment_ID,Order_Date,Year,Quarter,Month,Day,Delivery_Date,Product,Country,Transport_Mode,Sum of Qty_Kg,Sum of Selling_Price_Per_Kg,Sum of Cost_Per_Kg,Sum of Freight_Cost_INR,Sum of Wasted_Kg,Cold_Chain,Status,Sum of Delay_Penalty_INR,Delay_Reason,Sum of Transit_Days,Sum of Expected_Days,Sum of Delay_Days,Is_Delayed
+EXP-1001,2025-11-06 00:00:00,2025,Qtr 4,November,8,2025-11-18 00:00:00,Pomegranate,Oman,Sea,5479,133.49,69.6,20056,233,Yes,Delivered,3945,Port congestion,10,6,4,Delayed
+EXP-1002,2025-10-09 00:00:00,2025,Qtr 4,October,13,2025-10-25 00:00:00,Onion,UAE,Sea,4764,22.73,11.5,15410,109,No,Delivered,3430,"",12,8,4,Delayed
+EXP-1003,2025-05-08 00:00:00,2025,Qtr 2,May,11,2025-06-09 00:00:00,Grapes,Netherlands,Sea,8556,86.7,45.87,29969,282,Yes,Delivered,7700,Customs hold,29,24,5,Delayed
+EXP-1004,2025-05-12 00:00:00,2025,Qtr 2,May,17,2025-05-24 00:00:00,Onion,Bangladesh,Sea,8355,21.53,11.6,0,437,Yes,Delivered,0,"",7,7,0,On Time
+EXP-1005,2025-06-07 00:00:00,2025,Qtr 2,June,12,2025-06-22 00:00:00,Pomegranate,Bangladesh,Sea,11313,124.16,74.79,39865,479,Yes,Delivered,0,"",10,7,3,Delayed
+EXP-1006,2025-10-14 00:00:00,2025,Qtr 4,October,19,2025-10-22 00:00:00,Mango,Netherlands,Air,659,89.66,46.08,14895,8,Yes,Delivered,0,"",3,2,1,On Time
+EXP-1007,2025-06-19 00:00:00,2025,Qtr 2,June,21,2025-06-28 00:00:00,Pomegranate,Bangladesh,Sea,8025,129.24,71.24,27187,415,Yes,Delivered,0,"",7,7,0,On Time
+EXP-1008,2025-04-10 00:00:00,2025,Qtr 2,April,13,2025-05-09 00:00:00,Banana,UK,Sea,5522,25.8,13.83,16937,167,Yes,In Transit,0,"",26,26,0,On Time
+EXP-1009,2025-08-28 00:00:00,2025,Qtr 3,August,31,2025-09-26 00:00:00,Pomegranate,Germany,Sea,11955,120.44,75.16,36027,391,Yes,Delivered,0,Weather,26,25,1,On Time
+EXP-1010,2025-12-04 00:00:00,2025,Qtr 4,December,6,2025-12-16 00:00:00,Pomegranate,Bangladesh,Sea,2354,124.4,74.3,7620,90,Yes,Delivered,0,Port congestion,10,7,3,Delayed
+EXP-1011,2025-12-13 00:00:00,2025,Qtr 4,December,16,2025-12-19 00:00:00,Onion,Germany,Air,0,23.47,12.52,19870,40,Yes,Delivered,0,Port congestion,3,2,1,On Time
+EXP-1012,2025-06-10 00:00:00,2025,Qtr 2,June,15,2025-06-19 00:00:00,Pomegranate,Netherlands,Air,826,129.61,70.05,16489,20,No,Delivered,0,Customs hold,4,2,2,On Time
+EXP-1013,2025-06-05 00:00:00,2025,Qtr 2,June,7,2025-06-19 00:00:00,Mango,Saudi Arabia,Sea,8127,89.09,42.99,27631,222,Yes,In Transit,0,Weather,12,10,2,On Time
+EXP-1014,2025-09-01 00:00:00,2025,Qtr 3,September,3,2025-09-05 00:00:00,Onion,Russia,Air,958,22.82,11.94,18964,0,Yes,Delivered,0,"",2,2,0,On Time
+EXP-1015,2025-06-23 00:00:00,2025,Qtr 2,June,25,2025-07-05 00:00:00,Banana,UAE,Sea,5308,28.36,14.34,17354,730,Yes,In Transit,0,Customs hold,10,8,2,On Time
+EXP-1016,2025-07-16 00:00:00,2025,Qtr 3,July,20,2025-08-13 00:00:00,Mango,Netherlands,Sea,3570,95.43,43.57,10343,306,Yes,Delivered,0,"",24,24,0,On Time
+EXP-1017,2025-04-12 00:00:00,2025,Qtr 2,April,16,2025-04-24 00:00:00,Onion,Oman,Sea,0,23.92,11.76,6525,111,Yes,Delivered,0,"",8,6,2,On Time
+EXP-1018,2025-04-22 00:00:00,2025,Qtr 2,April,27,2025-05-09 00:00:00,Mango,UAE,Sea,6880,87.44,45.76,21560,565,Yes,In Transit,4954,Documentation,12,8,4,Delayed
+EXP-1019,2025-01-17 00:00:00,2025,Qtr 1,January,22,2025-01-24 00:00:00,Banana,UK,Air,1426,28.17,14.93,33627,93,Yes,Delivered,0,"",2,2,0,On Time
+EXP-1020,2025-05-01 00:00:00,2025,Qtr 2,May,5,2025-05-19 00:00:00,Pomegranate,Saudi Arabia,Sea,4133,123.67,77.17,12215,292,Yes,Delivered,2976,Weather,14,10,4,Delayed
+EXP-1021,2025-02-25 00:00:00,2025,Qtr 1,February,28,2025-03-25 00:00:00,Grapes,Netherlands,Sea,10756,84.71,50.45,38503,733,No,Delivered,0,Port congestion,25,24,1,On Time
+EXP-1022,2025-12-03 00:00:00,2025,Qtr 4,December,5,2025-12-09 00:00:00,Onion,Saudi Arabia,Air,1351,21.3,12.19,26469,38,Yes,Delivered,0,"",4,1,3,Delayed
+EXP-1023,2025-10-17 00:00:00,2025,Qtr 4,October,19,2025-10-22 00:00:00,Grapes,Bangladesh,Air,2187,84.59,48.65,42839,12,Yes,Delivered,0,Reefer fault,3,1,2,On Time
+EXP-1024,2025-12-12 00:00:00,2025,Qtr 4,December,17,2025-12-28 00:00:00,Grapes,Saudi Arabia,Sea,11489,82.1,46.48,38191,500,Yes,Delivered,0,Customs hold,11,10,1,On Time
+EXP-1025,2025-12-02 00:00:00,2025,Qtr 4,December,5,2026-01-01 00:00:00,Grapes,UK,Sea,2586,82.14,50.78,9071,120,Yes,Delivered,0,Reefer fault,27,26,1,On Time
+EXP-1026,2025-10-03 00:00:00,2025,Qtr 4,October,7,2025-11-02 00:00:00,Mango,UK,Sea,3175,92.21,47.82,10094,278,Yes,Delivered,0,"",26,26,0,On Time
+EXP-1027,2025-09-26 00:00:00,2025,Qtr 4,October,1,2025-10-13 00:00:00,Banana,Oman,Sea,11937,25.27,14.8,35014,545,Yes,Delivered,12892,Documentation,12,6,6,Delayed
+EXP-1028,2025-08-04 00:00:00,2025,Qtr 3,August,6,2025-09-01 00:00:00,Grapes,Germany,Sea,0,81.02,45.95,6468,27,Yes,Delivered,0,Reefer fault,26,25,1,On Time
+EXP-1029,2025-09-03 00:00:00,2025,Qtr 3,September,8,2025-10-08 00:00:00,Banana,Russia,Sea,6433,28.02,13.38,21124,360,Yes,Delivered,0,Weather,30,28,2,On Time
+EXP-1030,2025-08-20 00:00:00,2025,Qtr 3,August,24,2025-09-02 00:00:00,Banana,Bangladesh,Sea,3222,27.95,13.39,9406,80,No,Delivered,0,Port congestion,9,7,2,On Time
+EXP-1031,2025-11-21 00:00:00,2025,Qtr 4,November,24,2025-12-01 00:00:00,Banana,Bangladesh,Sea,9708,27.74,13.54,34013,558,Yes,Delivered,0,"",7,7,0,On Time
+EXP-1032,2025-10-28 00:00:00,2025,Qtr 4,October,31,2025-11-11 00:00:00,Mango,Saudi Arabia,Sea,6413,85.44,45.55,21751,412,Yes,Delivered,0,Weather,11,10,1,On Time
+EXP-1033,2025-05-12 00:00:00,2025,Qtr 2,May,15,2025-05-22 00:00:00,Mango,Oman,Sea,6308,96.12,48.11,21628,294,Yes,Delivered,0,Documentation,7,6,1,On Time
+EXP-1034,2025-12-12 00:00:00,2025,Qtr 4,December,17,2025-12-26 00:00:00,Banana,Oman,Sea,4276,27.17,13.82,15067,204,Yes,Delivered,0,Weather,9,6,3,Delayed
+EXP-1035,2025-11-06 00:00:00,2025,Qtr 4,November,11,2025-11-23 00:00:00,Banana,Saudi Arabia,Sea,6288,25.03,15,18588,673,Yes,Delivered,0,"",12,10,2,On Time
+EXP-1036,2025-05-27 00:00:00,2025,Qtr 2,May,31,2025-06-27 00:00:00,Grapes,Netherlands,Sea,11527,83.98,49.28,40530,227,Yes,In Transit,0,Reefer fault,27,24,3,Delayed
+EXP-1037,2025-07-23 00:00:00,2025,Qtr 3,July,26,2025-07-29 00:00:00,Banana,UK,Air,497,27.82,14.2,10757,11,Yes,In Transit,0,Customs hold,3,2,1,On Time
+EXP-1038,2025-10-10 00:00:00,2025,Qtr 4,October,12,2025-10-17 00:00:00,Onion,Oman,Air,2341,23.46,12.45,52330,75,Yes,Delivered,1686,Port congestion,5,1,4,Delayed
+EXP-1039,2025-04-08 00:00:00,2025,Qtr 2,April,12,2025-05-10 00:00:00,Onion,Russia,Sea,7796,23.99,12.08,23435,372,Yes,Delivered,0,"",28,28,0,On Time
+EXP-1040,2025-12-08 00:00:00,2025,Qtr 4,December,13,2025-12-21 00:00:00,Onion,Oman,Sea,8891,24.16,12.52,29016,358,No,Delivered,0,Customs hold,8,6,2,On Time
+EXP-1041,2025-08-18 00:00:00,2025,Qtr 3,August,21,2025-09-18 00:00:00,Grapes,Russia,Sea,10596,86.54,50.75,36332,447,Yes,Delivered,0,"",28,28,0,On Time
+EXP-1042,2025-01-05 00:00:00,2025,Qtr 1,January,8,2025-02-05 00:00:00,Banana,Germany,Sea,5773,28.59,14.9,20235,95,Yes,Delivered,0,Customs hold,28,25,3,Delayed
+EXP-1043,2025-12-26 00:00:00,2025,Qtr 4,December,28,2025-12-29 00:00:00,Pomegranate,Oman,Air,1731,119.29,70.65,33538,34,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1044,2025-01-06 00:00:00,2025,Qtr 1,January,11,2025-01-14 00:00:00,Mango,Russia,Air,1986,84.28,46.29,37912,35,No,Delivered,0,Reefer fault,3,2,1,On Time
+EXP-1045,2025-01-21 00:00:00,2025,Qtr 1,January,26,2025-02-06 00:00:00,Pomegranate,UAE,Sea,3316,134.46,68.78,11598,205,Yes,Delivered,0,"",11,8,3,Delayed
+EXP-1046,2025-07-14 00:00:00,2025,Qtr 3,July,18,2025-08-17 00:00:00,Pomegranate,Russia,Sea,1936,132.52,70.21,6894,54,Yes,Delivered,0,Customs hold,30,28,2,On Time
+EXP-1047,2025-08-09 00:00:00,2025,Qtr 3,August,11,2025-08-19 00:00:00,Pomegranate,Oman,Sea,9118,132.05,70.02,26569,341,Yes,Delivered,0,Reefer fault,8,6,2,On Time
+EXP-1048,2025-08-02 00:00:00,2025,Qtr 3,August,5,2025-09-02 00:00:00,Onion,Germany,Sea,2610,21.38,12.88,8846,122,Yes,Delivered,0,"",28,25,3,Delayed
+EXP-1049,2025-08-22 00:00:00,2025,Qtr 3,August,24,2025-09-07 00:00:00,Mango,Saudi Arabia,Sea,3461,89.86,43.45,11375,228,Yes,Delivered,2492,"",14,10,4,Delayed
+EXP-1050,2025-08-10 00:00:00,2025,Qtr 3,August,13,2025-09-09 00:00:00,Mango,Germany,Sea,3697,89,44.02,12524,240,Yes,Delivered,0,"",27,25,2,On Time
+EXP-1051,2025-05-31 00:00:00,2025,Qtr 2,June,2,2025-06-09 00:00:00,Onion,Russia,Air,886,23.22,12.41,19408,19,Yes,Delivered,797,Weather,7,2,5,Delayed
+EXP-1052,2025-05-04 00:00:00,2025,Qtr 2,May,8,2025-06-02 00:00:00,Pomegranate,Germany,Sea,4136,128.36,75.3,13983,380,No,Delivered,0,"",25,25,0,On Time
+EXP-1053,2025-07-07 00:00:00,2025,Qtr 3,July,9,2025-07-17 00:00:00,Mango,UAE,Sea,8934,94.71,43.08,31715,667,Yes,Delivered,0,"",8,8,0,On Time
+EXP-1054,2025-09-21 00:00:00,2025,Qtr 3,September,24,2025-09-26 00:00:00,Mango,Germany,Air,968,94.91,44.93,18370,0,Yes,In Transit,0,"",2,2,0,On Time
+EXP-1055,2025-05-12 00:00:00,2025,Qtr 2,May,14,2025-05-15 00:00:00,Grapes,Saudi Arabia,Air,1369,89.52,50,31423,5,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1056,2025-08-31 00:00:00,2025,Qtr 3,September,2,2025-09-05 00:00:00,Onion,UK,Air,1674,23.66,12.94,33078,2,Yes,Delivered,0,Customs hold,3,2,1,On Time
+EXP-1057,2025-02-20 00:00:00,2025,Qtr 1,February,25,2025-03-09 00:00:00,Mango,Bangladesh,Sea,7985,89.33,45.5,23508,477,Yes,Delivered,7186,Documentation,12,7,5,Delayed
+EXP-1058,2025-12-05 00:00:00,2025,Qtr 4,December,7,2025-12-31 00:00:00,Grapes,Netherlands,Sea,0,88.23,48.68,8033,75,Yes,Delivered,0,"",24,24,0,On Time
+EXP-1059,2025-08-18 00:00:00,2025,Qtr 3,August,21,2025-09-15 00:00:00,Grapes,Netherlands,Sea,10322,85.42,48.97,36027,455,Yes,Delivered,0,"",25,24,1,On Time
+EXP-1060,2025-07-11 00:00:00,2025,Qtr 3,July,16,2025-07-29 00:00:00,Mango,Oman,Sea,10211,91.35,47.72,33531,484,Yes,In Transit,12866,Customs hold,13,6,7,Delayed
+EXP-1061,2025-02-07 00:00:00,2025,Qtr 1,February,12,2025-03-11 00:00:00,Onion,UK,Sea,6445,22.02,11.7,21814,159,Yes,Delivered,0,Reefer fault,27,26,1,On Time
+EXP-1062,2025-06-01 00:00:00,2025,Qtr 2,June,4,2025-06-11 00:00:00,Mango,Bangladesh,Sea,11165,92.88,46.46,32221,707,No,Delivered,0,"",7,7,0,On Time
+EXP-1063,2025-10-02 00:00:00,2025,Qtr 4,October,6,2025-11-02 00:00:00,Mango,Germany,Sea,11824,95.04,43.42,43164,565,Yes,Delivered,0,Port congestion,27,25,2,On Time
+EXP-1064,2025-12-13 00:00:00,2025,Qtr 4,December,17,2026-01-20 00:00:00,Grapes,Russia,Sea,5561,90.11,50.28,20396,250,Yes,Delivered,6006,Documentation,34,28,6,Delayed
+EXP-1065,2025-10-07 00:00:00,2025,Qtr 4,October,12,2025-10-14 00:00:00,Onion,UK,Air,1368,22.26,12.64,29195,0,Yes,Delivered,0,"",2,2,0,On Time
+EXP-1066,2025-04-06 00:00:00,2025,Qtr 2,April,11,2025-05-09 00:00:00,Banana,Germany,Sea,6887,24.89,13.5,0,61,Yes,Delivered,0,Customs hold,28,25,3,Delayed
+EXP-1067,2025-11-08 00:00:00,2025,Qtr 4,November,11,2025-11-18 00:00:00,Onion,Bangladesh,Sea,593,22.95,12.74,1731,16,Yes,In Transit,0,"",7,7,0,On Time
+EXP-1068,2025-07-11 00:00:00,2025,Qtr 3,July,13,2025-07-19 00:00:00,Onion,Oman,Sea,6418,21.68,12.73,23082,432,Yes,Delivered,0,"",6,6,0,On Time
+EXP-1069,2025-08-01 00:00:00,2025,Qtr 3,August,3,2025-09-01 00:00:00,Banana,Russia,Sea,8660,25.03,13.92,31083,215,Yes,Delivered,0,Customs hold,29,28,1,On Time
+EXP-1070,2025-08-18 00:00:00,2025,Qtr 3,August,21,2025-08-28 00:00:00,Mango,Oman,Sea,9785,96.77,46.85,29252,717,Yes,Delivered,0,Documentation,7,6,1,On Time
+EXP-1071,2025-06-28 00:00:00,2025,Qtr 2,June,30,2025-07-07 00:00:00,Banana,Oman,Sea,3024,24.77,14.12,8872,219,Yes,Delivered,0,"",7,6,1,On Time
+EXP-1073,2025-09-25 00:00:00,2025,Qtr 3,September,29,2025-10-10 00:00:00,Onion,UAE,Sea,11815,21.96,11.64,36857,161,No,Delivered,0,Customs hold,11,8,3,Delayed
+EXP-1074,2025-04-01 00:00:00,2025,Qtr 2,April,6,2025-05-05 00:00:00,Pomegranate,Russia,Sea,3757,137.4,74.71,12138,197,No,Delivered,0,"",29,28,1,On Time
+EXP-1075,2025-03-08 00:00:00,2025,Qtr 1,March,11,2025-04-07 00:00:00,Pomegranate,Netherlands,Sea,5908,128.36,72.45,20101,186,Yes,In Transit,0,Weather,27,24,3,Delayed
+EXP-1076,2025-04-16 00:00:00,2025,Qtr 2,April,18,2025-04-19 00:00:00,Pomegranate,Saudi Arabia,Air,2407,128.43,71.33,46320,0,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1077,2025-01-22 00:00:00,2025,Qtr 1,January,25,2025-02-20 00:00:00,Onion,UK,Sea,9441,22.27,11.4,29472,336,Yes,Delivered,0,"",26,26,0,On Time
+EXP-1078,2025-02-09 00:00:00,2025,Qtr 1,February,13,2025-02-14 00:00:00,Onion,UAE,Air,2184,23.48,12.71,45097,63,Yes,In Transit,0,"",1,1,0,On Time
+EXP-1079,2025-06-22 00:00:00,2025,Qtr 2,June,25,2025-07-05 00:00:00,Pomegranate,Saudi Arabia,Sea,11012,119.66,72.71,34628,609,Yes,Delivered,0,"",10,10,0,On Time
+EXP-1080,2025-04-25 00:00:00,2025,Qtr 2,April,27,2025-04-29 00:00:00,Mango,Saudi Arabia,Air,546,84.01,43.4,10346,23,Yes,In Transit,0,Documentation,2,1,1,On Time
+EXP-1081,2025-08-01 00:00:00,2025,Qtr 3,August,4,2025-09-01 00:00:00,Onion,Russia,Sea,3153,21.44,12.61,11233,239,No,Delivered,0,"",28,28,0,On Time
+EXP-1082,2025-07-20 00:00:00,2025,Qtr 3,July,23,2025-08-07 00:00:00,Onion,UAE,Sea,3424,23.58,11.9,12558,215,Yes,Delivered,4314,Customs hold,15,8,7,Delayed
+EXP-1083,2025-05-30 00:00:00,2025,Qtr 2,June,4,2025-07-02 00:00:00,Pomegranate,Germany,Sea,6427,119.11,69.95,18663,28,Yes,In Transit,0,Documentation,28,25,3,Delayed
+EXP-1084,2025-10-25 00:00:00,2025,Qtr 4,October,28,2025-11-25 00:00:00,Pomegranate,UK,Sea,8643,121.44,74.89,28998,348,Yes,Delivered,0,Port congestion,28,26,2,On Time
+EXP-1085,2025-01-02 00:00:00,2025,Qtr 1,January,6,2025-02-02 00:00:00,Banana,UK,Sea,3547,28.2,14.9,11874,200,Yes,Delivered,0,Customs hold,27,26,1,On Time
+EXP-1086,2025-09-17 00:00:00,2025,Qtr 3,September,19,2025-10-15 00:00:00,Banana,UK,Sea,7650,27.96,13.33,23836,512,Yes,Delivered,0,"",26,26,0,On Time
+EXP-1087,2025-04-02 00:00:00,2025,Qtr 2,April,4,2025-04-10 00:00:00,Grapes,Oman,Sea,10148,90,49.14,32442,483,Yes,Delivered,0,"",6,6,0,On Time
+EXP-1088,2025-11-29 00:00:00,2025,Qtr 4,December,3,2025-12-12 00:00:00,Grapes,UAE,Sea,11809,85.95,46.19,41530,532,No,Delivered,0,Documentation,9,8,1,On Time
+EXP-1089,2025-02-23 00:00:00,2025,Qtr 1,February,26,2025-03-24 00:00:00,Pomegranate,UK,Sea,5891,127.56,75.27,17906,99,No,In Transit,0,"",26,26,0,On Time
+EXP-1090,2025-02-01 00:00:00,2025,Qtr 1,February,5,2025-02-13 00:00:00,Grapes,UAE,Sea,4859,82.08,51.24,17037,346,No,Delivered,0,"",8,8,0,On Time
+EXP-1092,2025-07-25 00:00:00,2025,Qtr 3,July,29,2025-08-04 00:00:00,Mango,Oman,Sea,4170,89.77,43.9,14017,191,Yes,In Transit,0,"",6,6,0,On Time
+EXP-1093,2025-02-28 00:00:00,2025,Qtr 1,March,2,2025-03-05 00:00:00,Grapes,Germany,Air,964,82.01,50.3,23052,0,No,Delivered,0,Weather,3,2,1,On Time
+EXP-1094,2025-12-18 00:00:00,2025,Qtr 4,December,20,2026-01-14 00:00:00,Onion,Germany,Sea,3698,21.05,12.15,12036,144,No,Delivered,0,"",25,25,0,On Time
+EXP-1095,2025-02-09 00:00:00,2025,Qtr 1,February,11,2025-03-09 00:00:00,Onion,Germany,Sea,10661,23.88,12.94,37227,420,No,In Transit,0,Port congestion,26,25,1,On Time
+EXP-1096,2025-05-28 00:00:00,2025,Qtr 2,May,30,2025-06-03 00:00:00,Grapes,Bangladesh,Air,2391,91.53,49.45,52130,0,Yes,Delivered,0,"",4,1,3,Delayed
+EXP-1097,2025-02-27 00:00:00,2025,Qtr 1,March,2,2025-04-03 00:00:00,Grapes,Russia,Sea,5724,85.48,48.13,19851,284,Yes,Delivered,4121,"",32,28,4,Delayed
+EXP-1098,2025-08-06 00:00:00,2025,Qtr 3,August,11,2025-08-24 00:00:00,Pomegranate,Oman,Sea,9382,123.71,76.32,33746,136,Yes,In Transit,11821,Reefer fault,13,6,7,Delayed
+EXP-1099,2025-03-30 00:00:00,2025,Qtr 2,April,1,2025-04-11 00:00:00,Mango,Oman,Sea,2630,90.61,44.2,9415,76,Yes,Delivered,1894,Reefer fault,10,6,4,Delayed
+EXP-1100,2025-01-27 00:00:00,2025,Qtr 1,February,1,2025-02-26 00:00:00,Banana,Germany,Sea,2354,26.77,14.28,7754,256,Yes,Delivered,0,"",25,25,0,On Time
+EXP-1101,2025-12-09 00:00:00,2025,Qtr 4,December,14,2025-12-18 00:00:00,Grapes,Saudi Arabia,Air,619,83.4,47.18,12231,17,Yes,Delivered,0,Documentation,4,1,3,Delayed
+EXP-1102,2025-01-01 00:00:00,2025,Qtr 1,January,4,2025-01-13 00:00:00,Pomegranate,Oman,Sea,1867,128.72,70.15,6072,85,No,Delivered,0,Documentation,9,6,3,Delayed
+EXP-1103,2025-06-18 00:00:00,2025,Qtr 2,June,23,2025-07-04 00:00:00,Pomegranate,UAE,Sea,4765,125.17,75.84,15025,123,Yes,Delivered,0,"",11,8,3,Delayed
+EXP-1104,2025-10-25 00:00:00,2025,Qtr 4,October,27,2025-11-04 00:00:00,Mango,Oman,Sea,9134,83.63,48.56,29506,483,Yes,Delivered,0,Reefer fault,8,6,2,On Time
+EXP-1105,2025-02-16 00:00:00,2025,Qtr 1,February,21,2025-03-20 00:00:00,Pomegranate,UK,Sea,9675,124.73,75.2,30905,506,Yes,In Transit,0,Customs hold,27,26,1,On Time
+EXP-1106,2025-01-27 00:00:00,2025,Qtr 1,January,30,2025-02-27 00:00:00,Banana,Germany,Sea,8089,27.34,14.84,25514,505,Yes,In Transit,0,Port congestion,28,25,3,Delayed
+EXP-1107,2025-09-27 00:00:00,2025,Qtr 3,September,30,2025-10-27 00:00:00,Grapes,Netherlands,Sea,9083,92.83,47.89,30955,521,Yes,Delivered,0,Reefer fault,27,24,3,Delayed
+EXP-1108,2025-02-23 00:00:00,2025,Qtr 1,February,27,2025-03-07 00:00:00,Banana,Oman,Sea,5136,27.22,13.92,18519,406,Yes,Delivered,0,Weather,8,6,2,On Time
+EXP-1109,2025-02-03 00:00:00,2025,Qtr 1,February,5,2025-02-08 00:00:00,Grapes,Saudi Arabia,Air,2102,84.91,46.83,47043,47,Yes,In Transit,0,Customs hold,3,1,2,On Time
+EXP-1110,2025-11-25 00:00:00,2025,Qtr 4,November,29,2025-12-08 00:00:00,Grapes,Bangladesh,Sea,10397,84.36,49.81,32232,346,No,Delivered,0,Reefer fault,9,7,2,On Time
+EXP-1111,2025-09-10 00:00:00,2025,Qtr 3,September,14,2025-10-13 00:00:00,Mango,Russia,Sea,6778,87.83,48.46,20904,379,Yes,Delivered,0,Weather,29,28,1,On Time
+EXP-1112,2025-07-14 00:00:00,2025,Qtr 3,July,17,2025-07-19 00:00:00,Onion,Netherlands,Air,0,23.99,12.73,39256,7,Yes,In Transit,0,"",2,2,0,On Time
+EXP-1113,2025-08-16 00:00:00,2025,Qtr 3,August,21,2025-08-29 00:00:00,Mango,UAE,Sea,5591,94.73,48.47,20184,398,Yes,Delivered,0,"",8,8,0,On Time
+EXP-1114,2025-02-07 00:00:00,2025,Qtr 1,February,10,2025-03-07 00:00:00,Pomegranate,Germany,Sea,9293,124.17,70.81,28550,400,Yes,In Transit,0,"",25,25,0,On Time
+EXP-1115,2025-10-21 00:00:00,2025,Qtr 4,October,25,2025-11-05 00:00:00,Mango,Bangladesh,Sea,8060,94.13,47.66,23261,209,Yes,Delivered,5803,Documentation,11,7,4,Delayed
+EXP-1116,2025-02-11 00:00:00,2025,Qtr 1,February,14,2025-02-15 00:00:00,Banana,Bangladesh,Air,1980,26.35,14.43,39424,54,No,Delivered,0,"",1,1,0,On Time
+EXP-1117,2025-02-19 00:00:00,2025,Qtr 1,February,21,2025-02-24 00:00:00,Pomegranate,UK,Air,2358,120.85,76.19,55520,16,Yes,Delivered,0,Reefer fault,3,2,1,On Time
+EXP-1118,2025-03-29 00:00:00,2025,Qtr 2,April,2,2025-05-01 00:00:00,Grapes,UK,Sea,5370,93.49,48.82,18270,144,Yes,Delivered,0,Customs hold,29,26,3,Delayed
+EXP-1119,2025-04-25 00:00:00,2025,Qtr 2,April,27,2025-05-26 00:00:00,Pomegranate,Germany,Sea,4185,125.38,75.77,12225,211,No,Delivered,3013,Customs hold,29,25,4,Delayed
+EXP-1120,2025-05-23 00:00:00,2025,Qtr 2,May,26,2025-06-28 00:00:00,Pomegranate,Russia,Sea,9944,135.49,69.75,35014,169,No,In Transit,8950,Port congestion,33,28,5,Delayed
+EXP-1121,2025-07-12 00:00:00,2025,Qtr 3,July,16,2025-07-17 00:00:00,Onion,Saudi Arabia,Air,908,23.46,11.45,17164,0,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1122,2025-01-10 00:00:00,2025,Qtr 1,January,12,2025-01-13 00:00:00,Mango,UAE,Air,2093,94.41,43.29,48602,29,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1123,2025-09-28 00:00:00,2025,Qtr 4,October,2,2025-10-11 00:00:00,Onion,UAE,Sea,4263,21.62,11.73,13862,0,Yes,Delivered,0,Port congestion,9,8,1,On Time
+EXP-1124,2025-05-02 00:00:00,2025,Qtr 2,May,4,2025-05-07 00:00:00,Grapes,Bangladesh,Air,473,93.38,46.46,10984,9,Yes,In Transit,0,Customs hold,3,1,2,On Time
+EXP-1125,2025-11-12 00:00:00,2025,Qtr 4,November,17,2025-11-30 00:00:00,Pomegranate,UAE,Sea,2611,131.05,71.11,7921,42,Yes,Delivered,2350,"",13,8,5,Delayed
+EXP-1126,2025-05-19 00:00:00,2025,Qtr 2,May,24,2025-06-06 00:00:00,Onion,Bangladesh,Sea,7013,22.89,12.16,20347,230,Yes,Delivered,7574,Weather,13,7,6,Delayed
+EXP-1127,2025-10-25 00:00:00,2025,Qtr 4,October,27,2025-11-24 00:00:00,Banana,Russia,Sea,1693,25.93,14.33,5242,115,Yes,Delivered,0,"",28,28,0,On Time
+EXP-1128,2025-01-04 00:00:00,2025,Qtr 1,January,6,2025-01-07 00:00:00,Banana,Saudi Arabia,Air,351,28.17,14.16,7825,13,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1129,2025-03-19 00:00:00,2025,Qtr 1,March,22,2025-03-28 00:00:00,Mango,Oman,Air,982,84.91,43.96,22063,61,Yes,In Transit,884,Weather,6,1,5,Delayed
+EXP-1130,2025-08-23 00:00:00,2025,Qtr 3,August,28,2025-08-29 00:00:00,Banana,UAE,Air,605,26.09,13.78,12580,0,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1131,2025-12-01 00:00:00,2025,Qtr 4,December,6,2025-12-12 00:00:00,Onion,Oman,Sea,871,21.3,12.73,2589,0,Yes,Delivered,0,"",6,6,0,On Time
+EXP-1132,2025-02-21 00:00:00,2025,Qtr 1,February,26,2025-03-24 00:00:00,Grapes,UK,Sea,9927,92.85,49.2,31776,542,No,In Transit,0,"",26,26,0,On Time
+EXP-1133,2025-06-29 00:00:00,2025,Qtr 3,July,4,2025-07-14 00:00:00,Onion,UAE,Sea,4249,21.96,11.7,14225,172,Yes,Delivered,0,"",10,8,2,On Time
+EXP-1134,2025-07-27 00:00:00,2025,Qtr 3,July,30,2025-08-25 00:00:00,Mango,UK,Sea,10460,95.83,48.21,33736,606,Yes,Delivered,0,"",26,26,0,On Time
+EXP-1135,2025-07-24 00:00:00,2025,Qtr 3,July,27,2025-08-21 00:00:00,Banana,Germany,Sea,0,26.05,13.99,38706,447,Yes,Delivered,0,"",25,25,0,On Time
+EXP-1136,2025-12-15 00:00:00,2025,Qtr 4,December,18,2025-12-28 00:00:00,Mango,Bangladesh,Sea,2409,87,47.59,8022,132,No,Delivered,0,Documentation,10,7,3,Delayed
+EXP-1137,2025-01-19 00:00:00,2025,Qtr 1,January,24,2025-02-24 00:00:00,Grapes,UK,Sea,11911,80.81,45.84,43107,328,Yes,Delivered,10720,"",31,26,5,Delayed
+EXP-1138,2025-05-01 00:00:00,2025,Qtr 2,May,5,2025-05-07 00:00:00,Onion,Russia,Air,1494,20.92,12.63,32130,46,Yes,Delivered,0,"",2,2,0,On Time
+EXP-1139,2025-07-23 00:00:00,2025,Qtr 3,July,27,2025-08-08 00:00:00,Pomegranate,Saudi Arabia,Sea,10285,128.81,77.44,0,0,No,Delivered,0,Weather,12,10,2,On Time
+EXP-1140,2025-12-02 00:00:00,2025,Qtr 4,December,6,2025-12-07 00:00:00,Banana,UAE,Air,2167,27.86,14.18,45216,0,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1141,2025-06-02 00:00:00,2025,Qtr 2,June,4,2025-07-02 00:00:00,Grapes,Russia,Sea,10965,91.43,47.37,32618,615,Yes,Delivered,0,"",28,28,0,On Time
+EXP-1142,2025-12-05 00:00:00,2025,Qtr 4,December,9,2025-12-10 00:00:00,Mango,Bangladesh,Air,2210,92.42,44.95,49776,0,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1143,2025-07-08 00:00:00,2025,Qtr 3,July,11,2025-08-04 00:00:00,Onion,Netherlands,Sea,11552,21.22,12.88,35012,28,Yes,Delivered,0,"",24,24,0,On Time
+EXP-1144,2025-03-30 00:00:00,2025,Qtr 2,April,1,2025-04-12 00:00:00,Pomegranate,UAE,Sea,9803,126.79,72.43,35067,350,Yes,Delivered,0,Reefer fault,11,8,3,Delayed
+EXP-1145,2025-12-12 00:00:00,2025,Qtr 4,December,14,2025-12-23 00:00:00,Banana,Bangladesh,Sea,6003,24.88,15,18738,318,No,Delivered,0,Weather,9,7,2,On Time
+EXP-1146,2025-01-02 00:00:00,2025,Qtr 1,January,7,2025-01-10 00:00:00,Grapes,Netherlands,Air,470,87.98,48.08,10203,2,Yes,In Transit,0,Customs hold,3,2,1,On Time
+EXP-1147,2025-04-22 00:00:00,2025,Qtr 2,April,26,2025-05-04 00:00:00,Pomegranate,Bangladesh,Sea,3820,135.01,75.03,13949,254,No,In Transit,0,Customs hold,8,7,1,On Time
+EXP-1148,2025-05-11 00:00:00,2025,Qtr 2,May,16,2025-06-14 00:00:00,Grapes,Russia,Sea,11722,87.68,51.21,41222,599,No,Delivered,0,Port congestion,29,28,1,On Time
+EXP-1149,2025-06-14 00:00:00,2025,Qtr 2,June,17,2025-07-16 00:00:00,Mango,Russia,Sea,5751,84.62,47.31,18364,523,Yes,Delivered,0,"",29,28,1,On Time
+EXP-1150,2025-02-01 00:00:00,2025,Qtr 1,February,3,2025-03-06 00:00:00,Pomegranate,Russia,Sea,11202,122.85,73.23,34106,865,No,Delivered,0,Customs hold,31,28,3,Delayed
+EXP-1151,2025-01-18 00:00:00,2025,Qtr 1,January,23,2025-01-31 00:00:00,Mango,Bangladesh,Sea,6974,95.64,45.89,21174,526,Yes,Delivered,0,Port congestion,8,7,1,On Time
+EXP-1152,2025-11-07 00:00:00,2025,Qtr 4,November,11,2025-11-18 00:00:00,Banana,Bangladesh,Sea,2821,25.05,13.71,10266,266,Yes,Delivered,0,"",7,7,0,On Time
+EXP-1153,2025-10-05 00:00:00,2025,Qtr 4,October,8,2025-11-06 00:00:00,Banana,Russia,Sea,4244,27.32,14.09,13312,259,Yes,Delivered,0,Weather,29,28,1,On Time
+EXP-1154,2025-09-15 00:00:00,2025,Qtr 3,September,20,2025-09-21 00:00:00,Grapes,Bangladesh,Air,1860,87.37,48.77,36202,0,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1155,2025-06-22 00:00:00,2025,Qtr 2,June,27,2025-07-03 00:00:00,Grapes,Oman,Sea,6394,88.88,45.92,21448,440,Yes,Delivered,0,"",6,6,0,On Time
+EXP-1156,2025-04-12 00:00:00,2025,Qtr 2,April,15,2025-04-23 00:00:00,Onion,Bangladesh,Sea,5893,23.48,12.07,20848,223,Yes,Delivered,0,Documentation,8,7,1,On Time
+EXP-1157,2025-05-06 00:00:00,2025,Qtr 2,May,11,2025-05-19 00:00:00,Pomegranate,Oman,Sea,3968,126.72,76,0,91,Yes,Delivered,0,Weather,8,6,2,On Time
+EXP-1158,2025-07-11 00:00:00,2025,Qtr 3,July,13,2025-08-08 00:00:00,Pomegranate,UK,Sea,8970,130.5,75.39,26775,561,No,Delivered,0,"",26,26,0,On Time
+EXP-1159,2025-12-11 00:00:00,2025,Qtr 4,December,14,2025-12-15 00:00:00,Onion,Saudi Arabia,Air,429,23.81,12.59,8764,11,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1160,2025-10-11 00:00:00,2025,Qtr 4,October,14,2025-11-13 00:00:00,Pomegranate,Russia,Sea,2514,121.14,73.55,7790,70,Yes,In Transit,0,Weather,30,28,2,On Time
+EXP-1161,2025-10-09 00:00:00,2025,Qtr 4,October,11,2025-10-21 00:00:00,Onion,Saudi Arabia,Sea,3262,21.69,11.96,10564,94,Yes,Delivered,0,"",10,10,0,On Time
+EXP-1162,2025-09-16 00:00:00,2025,Qtr 3,September,18,2025-10-13 00:00:00,Onion,Netherlands,Sea,5876,21.33,12.08,18398,251,Yes,Delivered,0,Documentation,25,24,1,On Time
+EXP-1163,2025-10-02 00:00:00,2025,Qtr 4,October,5,2025-10-29 00:00:00,Banana,Netherlands,Sea,6702,28.6,14.42,22749,12,No,Delivered,0,"",24,24,0,On Time
+EXP-1164,2025-05-10 00:00:00,2025,Qtr 2,May,13,2025-06-11 00:00:00,Mango,Germany,Sea,10948,90.12,45.13,31669,0,Yes,Delivered,7883,Port congestion,29,25,4,Delayed
+EXP-1165,2025-02-09 00:00:00,2025,Qtr 1,February,11,2025-03-08 00:00:00,Banana,Germany,Sea,11879,28.1,14.92,42269,356,Yes,Delivered,0,"",25,25,0,On Time
+EXP-1166,2025-10-23 00:00:00,2025,Qtr 4,October,27,2025-11-03 00:00:00,Onion,Oman,Sea,5119,21.88,11.66,16154,123,Yes,Delivered,0,Documentation,7,6,1,On Time
+EXP-1167,2025-05-26 00:00:00,2025,Qtr 2,May,28,2025-06-04 00:00:00,Pomegranate,Bangladesh,Sea,9303,133.97,70.88,28221,516,No,Delivered,0,"",7,7,0,On Time
+EXP-1168,2025-12-26 00:00:00,2025,Qtr 4,December,31,2026-01-08 00:00:00,Onion,UAE,Sea,2110,21.77,12.07,6543,35,Yes,Delivered,0,"",8,8,0,On Time
+EXP-1169,2025-10-05 00:00:00,2025,Qtr 4,October,9,2025-11-05 00:00:00,Onion,UK,Sea,7495,22.78,12.95,22863,304,Yes,Delivered,0,Documentation,27,26,1,On Time
+EXP-1170,2025-09-20 00:00:00,2025,Qtr 3,September,25,2025-10-05 00:00:00,Banana,Saudi Arabia,Sea,2891,26.15,13.64,9240,31,Yes,Delivered,0,"",10,10,0,On Time
+EXP-1171,2025-11-07 00:00:00,2025,Qtr 4,November,11,2025-12-10 00:00:00,Mango,Russia,Sea,9022,88.92,48.15,33078,620,Yes,Delivered,0,"",29,28,1,On Time
+EXP-1172,2025-12-16 00:00:00,2025,Qtr 4,December,18,2025-12-30 00:00:00,Pomegranate,Bangladesh,Sea,8892,127.45,71.11,27036,300,Yes,Delivered,8003,"",12,7,5,Delayed
+EXP-1173,2025-04-06 00:00:00,2025,Qtr 2,April,8,2025-05-07 00:00:00,Pomegranate,Russia,Sea,7818,126.29,70.5,23360,207,No,Delivered,0,Port congestion,29,28,1,On Time
+EXP-1174,2025-01-31 00:00:00,2025,Qtr 1,February,2,2025-02-03 00:00:00,Banana,Oman,Air,1118,28.28,14.85,25725,60,No,Delivered,0,"",1,1,0,On Time
+EXP-1175,2025-11-09 00:00:00,2025,Qtr 4,November,11,2025-11-13 00:00:00,Grapes,Russia,Air,2174,90.71,51.46,49762,32,Yes,Delivered,0,"",2,2,0,On Time
+EXP-1176,2025-03-09 00:00:00,2025,Qtr 1,March,13,2025-04-08 00:00:00,Onion,UK,Sea,5574,21.29,11.77,19712,0,Yes,Delivered,0,"",26,26,0,On Time
+EXP-1177,2025-05-23 00:00:00,2025,Qtr 2,May,28,2025-06-23 00:00:00,Onion,UK,Sea,10363,23.14,12.22,31891,526,Yes,Delivered,0,"",26,26,0,On Time
+EXP-1178,2025-01-03 00:00:00,2025,Qtr 1,January,7,2025-01-15 00:00:00,Pomegranate,Oman,Sea,9645,130.72,72.84,35372,174,No,Delivered,0,Customs hold,8,6,2,On Time
+EXP-1179,2025-11-12 00:00:00,2025,Qtr 4,November,16,2025-12-14 00:00:00,Grapes,UK,Sea,7579,92.02,47.48,24148,61,Yes,Delivered,0,Weather,28,26,2,On Time
+EXP-1180,2025-04-16 00:00:00,2025,Qtr 2,April,20,2025-04-28 00:00:00,Grapes,UAE,Sea,4373,89.83,49.12,12680,44,Yes,Delivered,0,"",8,8,0,On Time
+EXP-1181,2025-11-08 00:00:00,2025,Qtr 4,November,13,2025-12-11 00:00:00,Onion,UK,Sea,9909,23.37,11.8,36030,290,No,Delivered,0,Documentation,28,26,2,On Time
+EXP-1182,2025-04-18 00:00:00,2025,Qtr 2,April,20,2025-04-30 00:00:00,Banana,Bangladesh,Sea,9079,25.6,13.35,31808,1112,No,Delivered,0,Reefer fault,10,7,3,Delayed
+EXP-1183,2025-09-25 00:00:00,2025,Qtr 3,September,27,2025-10-07 00:00:00,Banana,UAE,Sea,4773,25.49,14.92,15463,302,No,Delivered,0,Customs hold,10,8,2,On Time
+EXP-1184,2025-02-16 00:00:00,2025,Qtr 1,February,18,2025-02-25 00:00:00,Mango,Bangladesh,Sea,4519,87.98,43.74,16279,179,Yes,Delivered,0,"",7,7,0,On Time
+EXP-1185,2025-01-26 00:00:00,2025,Qtr 1,January,28,2025-02-03 00:00:00,Pomegranate,Oman,Air,1074,129.63,75.65,21046,0,Yes,Delivered,967,Weather,6,1,5,Delayed
+EXP-1186,2025-06-08 00:00:00,2025,Qtr 2,June,12,2025-06-19 00:00:00,Onion,Bangladesh,Sea,10645,22.44,11.66,34468,621,Yes,Delivered,0,"",7,7,0,On Time
+EXP-1187,2025-03-30 00:00:00,2025,Qtr 2,April,3,2025-04-05 00:00:00,Grapes,Oman,Air,1937,81.74,50.37,43586,0,Yes,Delivered,0,"",2,1,1,On Time
+EXP-1188,2025-08-23 00:00:00,2025,Qtr 3,August,28,2025-09-22 00:00:00,Pomegranate,Germany,Sea,2991,129.14,74.22,9975,185,Yes,In Transit,0,"",25,25,0,On Time
+EXP-1189,2025-09-07 00:00:00,2025,Qtr 3,September,11,2025-09-13 00:00:00,Banana,Germany,Air,953,26.3,13.46,18382,0,Yes,Delivered,0,"",2,2,0,On Time
+EXP-1190,2025-10-05 00:00:00,2025,Qtr 4,October,7,2025-10-14 00:00:00,Grapes,Oman,Sea,0,86.78,48.71,18477,231,Yes,Delivered,0,Customs hold,7,6,1,On Time
+EXP-1191,2025-07-10 00:00:00,2025,Qtr 3,July,15,2025-08-08 00:00:00,Banana,Netherlands,Sea,11528,26.58,14.98,33863,676,Yes,Delivered,0,"",24,24,0,On Time
+EXP-1192,2025-07-04 00:00:00,2025,Qtr 3,July,7,2025-08-04 00:00:00,Pomegranate,UK,Sea,5885,118.76,72.44,17970,40,Yes,Delivered,0,Documentation,28,26,2,On Time
+EXP-1193,2025-07-25 00:00:00,2025,Qtr 3,July,27,2025-07-28 00:00:00,Grapes,Saudi Arabia,Air,695,84.91,49.6,13746,10,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1194,2025-03-31 00:00:00,2025,Qtr 2,April,5,2025-05-04 00:00:00,Grapes,Russia,Sea,9235,93.49,47,32183,547,Yes,Delivered,0,Documentation,29,28,1,On Time
+EXP-1195,2025-07-29 00:00:00,2025,Qtr 3,July,31,2025-08-29 00:00:00,Mango,UK,Sea,7846,94.95,48.21,25903,382,Yes,Delivered,0,Customs hold,29,26,3,Delayed
+EXP-1197,2025-07-21 00:00:00,2025,Qtr 3,July,25,2025-08-06 00:00:00,Pomegranate,Saudi Arabia,Sea,1426,125,71.5,4573,99,Yes,Delivered,0,Reefer fault,12,10,2,On Time
+EXP-1198,2025-12-21 00:00:00,2025,Qtr 4,December,24,2026-01-01 00:00:00,Pomegranate,UAE,Sea,2670,119.15,71.36,9312,47,Yes,Delivered,0,"",8,8,0,On Time
+EXP-1199,2025-01-24 00:00:00,2025,Qtr 1,January,29,2025-02-07 00:00:00,Onion,Oman,Sea,8403,21.41,12.35,24347,512,Yes,Delivered,0,Documentation,9,6,3,Delayed
+EXP-1200,2025-06-12 00:00:00,2025,Qtr 2,June,17,2025-06-19 00:00:00,Pomegranate,Oman,Air,1218,135.7,73.54,23091,13,Yes,Delivered,0,"",2,1,1,On Time
+EXP-1201,2025-09-18 00:00:00,2025,Qtr 3,September,23,2025-10-18 00:00:00,Mango,Germany,Sea,2121,89.9,44.85,6947,162,Yes,In Transit,0,"",25,25,0,On Time
+EXP-1202,2025-06-23 00:00:00,2025,Qtr 2,June,27,2025-07-24 00:00:00,Onion,Germany,Sea,1028,22.91,12.61,3322,47,No,Delivered,0,"",27,25,2,On Time
+EXP-1203,2025-06-21 00:00:00,2025,Qtr 2,June,25,2025-06-27 00:00:00,Pomegranate,Russia,Air,2188,127.28,72.27,41842,7,Yes,Delivered,0,"",2,2,0,On Time
+EXP-1204,2025-06-06 00:00:00,2025,Qtr 2,June,8,2025-07-06 00:00:00,Mango,Germany,Sea,9980,96.17,42.82,28885,732,Yes,Delivered,0,Customs hold,28,25,3,Delayed
+EXP-1205,2025-12-16 00:00:00,2025,Qtr 4,December,21,2026-01-17 00:00:00,Onion,Netherlands,Sea,3175,22.93,12.05,11302,203,Yes,Delivered,0,Customs hold,27,24,3,Delayed
+EXP-1206,2025-09-13 00:00:00,2025,Qtr 3,September,15,2025-09-29 00:00:00,Banana,Saudi Arabia,Sea,2266,26.69,13.87,8065,199,No,Delivered,1632,Weather,14,10,4,Delayed
+EXP-1207,2025-03-04 00:00:00,2025,Qtr 1,March,8,2025-04-02 00:00:00,Mango,Germany,Sea,11654,86.44,47.78,42351,1075,Yes,Delivered,0,"",25,25,0,On Time
+EXP-1208,2025-08-01 00:00:00,2025,Qtr 3,August,5,2025-08-30 00:00:00,Pomegranate,Germany,Sea,10294,137.26,69.81,31771,159,Yes,In Transit,0,"",25,25,0,On Time
+EXP-1209,2025-01-26 00:00:00,2025,Qtr 1,January,31,2025-03-04 00:00:00,Onion,Germany,Sea,4066,23.69,12.21,12638,18,No,Delivered,5123,"",32,25,7,Delayed
+EXP-1210,2025-04-01 00:00:00,2025,Qtr 2,April,5,2025-05-01 00:00:00,Mango,UK,Sea,5633,85.47,43.64,20212,214,Yes,Delivered,0,"",26,26,0,On Time
+EXP-1211,2025-02-20 00:00:00,2025,Qtr 1,February,24,2025-03-02 00:00:00,Banana,Oman,Sea,5729,24.82,14.42,18891,272,Yes,Delivered,0,"",6,6,0,On Time
+EXP-1212,2025-05-29 00:00:00,2025,Qtr 2,May,31,2025-06-06 00:00:00,Mango,Netherlands,Air,1698,94.3,44.96,36162,44,Yes,Delivered,1223,Weather,6,2,4,Delayed
+EXP-1213,2025-07-05 00:00:00,2025,Qtr 3,July,10,2025-07-12 00:00:00,Banana,Netherlands,Air,1654,28.38,13.34,32131,53,Yes,Delivered,0,"",2,2,0,On Time
+EXP-1214,2025-10-05 00:00:00,2025,Qtr 4,October,10,2025-10-17 00:00:00,Pomegranate,Oman,Sea,9284,119.54,72.56,33639,782,Yes,In Transit,0,Weather,7,6,1,On Time
+EXP-1215,2025-12-22 00:00:00,2025,Qtr 4,December,24,2026-01-01 00:00:00,Banana,Bangladesh,Sea,1556,26.57,15.08,5530,114,Yes,Delivered,0,Port congestion,8,7,1,On Time
+EXP-1216,2025-09-19 00:00:00,2025,Qtr 3,September,24,2025-09-25 00:00:00,Onion,Saudi Arabia,Air,501,22.3,12.85,10795,1,Yes,In Transit,0,"",1,1,0,On Time
+EXP-1217,2025-07-01 00:00:00,2025,Qtr 3,July,3,2025-07-29 00:00:00,Banana,UK,Sea,10630,26.22,14.27,32991,0,No,Delivered,0,"",26,26,0,On Time
+EXP-1218,2025-03-13 00:00:00,2025,Qtr 1,March,15,2025-03-24 00:00:00,Mango,Bangladesh,Sea,2644,85.99,46.7,8038,114,Yes,Delivered,0,Port congestion,9,7,2,On Time
+EXP-1219,2025-09-16 00:00:00,2025,Qtr 3,September,20,2025-09-26 00:00:00,Onion,Oman,Sea,3989,21.61,12.8,14209,212,Yes,In Transit,0,"",6,6,0,On Time
+EXP-1220,2025-07-19 00:00:00,2025,Qtr 3,July,21,2025-08-23 00:00:00,Banana,Netherlands,Sea,948,27.85,15.01,3297,55,Yes,Delivered,1536,"",33,24,9,Delayed
+EXP-1221,2025-12-24 00:00:00,2025,Qtr 4,December,28,2026-01-10 00:00:00,Onion,Bangladesh,Sea,8378,21.49,12.36,27608,283,Yes,Delivered,9048,Documentation,13,7,6,Delayed
+EXP-1222,2025-04-04 00:00:00,2025,Qtr 2,April,6,2025-05-01 00:00:00,Mango,Germany,Sea,11168,84.03,44.38,34310,544,Yes,Delivered,0,"",25,25,0,On Time
+EXP-1223,2025-05-03 00:00:00,2025,Qtr 2,May,6,2025-05-30 00:00:00,Banana,Netherlands,Sea,11772,27.65,15.1,34141,279,No,In Transit,0,"",24,24,0,On Time
+EXP-1225,2025-12-01 00:00:00,2025,Qtr 4,December,6,2025-12-14 00:00:00,Mango,UAE,Sea,1282,92.26,42.95,4482,10,Yes,In Transit,0,"",8,8,0,On Time
+EXP-1226,2025-07-06 00:00:00,2025,Qtr 3,July,11,2025-07-17 00:00:00,Mango,Oman,Sea,9691,84.16,45.37,30049,649,Yes,Delivered,0,"",6,6,0,On Time
+EXP-1227,2025-11-13 00:00:00,2025,Qtr 4,November,18,2025-12-18 00:00:00,Grapes,Russia,Sea,1055,87.16,48.21,3398,54,Yes,In Transit,0,Port congestion,30,28,2,On Time
+EXP-1228,2025-10-04 00:00:00,2025,Qtr 4,October,7,2025-10-08 00:00:00,Banana,Saudi Arabia,Air,1356,25.7,15.06,28571,69,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1229,2025-02-21 00:00:00,2025,Qtr 1,February,25,2025-03-09 00:00:00,Mango,Saudi Arabia,Sea,2409,87.08,48.19,8515,220,Yes,Delivered,0,Weather,12,10,2,On Time
+EXP-1230,2025-04-04 00:00:00,2025,Qtr 2,April,6,2025-04-16 00:00:00,Pomegranate,Saudi Arabia,Sea,6984,128.35,70.82,24673,228,Yes,In Transit,0,"",10,10,0,On Time
+EXP-1231,2025-11-19 00:00:00,2025,Qtr 4,November,22,2025-12-19 00:00:00,Grapes,Netherlands,Sea,3504,86.39,46.58,11739,188,Yes,In Transit,0,Reefer fault,27,24,3,Delayed
+EXP-1232,2025-04-24 00:00:00,2025,Qtr 2,April,29,2025-05-28 00:00:00,Pomegranate,UK,Sea,11997,120.89,77.1,43404,779,No,Delivered,0,Customs hold,29,26,3,Delayed
+EXP-1233,2025-06-12 00:00:00,2025,Qtr 2,June,15,2025-06-24 00:00:00,Onion,UAE,Sea,8352,23.23,11.5,30056,343,Yes,Delivered,0,"",9,8,1,On Time
+EXP-1234,2025-07-31 00:00:00,2025,Qtr 3,August,4,2025-08-12 00:00:00,Onion,UAE,Sea,8017,23.79,11.61,29181,42,Yes,Delivered,0,"",8,8,0,On Time
+EXP-1235,2025-04-17 00:00:00,2025,Qtr 2,April,20,2025-05-14 00:00:00,Onion,Netherlands,Sea,5875,21.55,11.81,18116,255,Yes,Delivered,0,"",24,24,0,On Time
+EXP-1236,2025-09-07 00:00:00,2025,Qtr 3,September,11,2025-10-10 00:00:00,Onion,Russia,Sea,4963,24.09,12.21,15798,259,No,Delivered,0,Documentation,29,28,1,On Time
+EXP-1237,2025-06-04 00:00:00,2025,Qtr 2,June,8,2025-06-12 00:00:00,Mango,Netherlands,Air,1835,91.02,43.49,39097,130,Yes,Delivered,0,"",4,2,2,On Time
+EXP-1238,2025-10-28 00:00:00,2025,Qtr 4,November,2,2025-11-30 00:00:00,Banana,UK,Sea,6338,27.99,14.88,21359,370,Yes,Delivered,0,Reefer fault,28,26,2,On Time
+EXP-1239,2025-11-06 00:00:00,2025,Qtr 4,November,9,2025-11-17 00:00:00,Grapes,Oman,Sea,2291,89.72,46.88,6943,33,Yes,Delivered,0,Reefer fault,8,6,2,On Time
+EXP-1240,2025-01-30 00:00:00,2025,Qtr 1,February,1,2025-02-09 00:00:00,Banana,Bangladesh,Sea,10712,27.08,13.86,39181,358,Yes,Delivered,0,Port congestion,8,7,1,On Time
+EXP-1241,2025-01-16 00:00:00,2025,Qtr 1,January,21,2025-02-17 00:00:00,Mango,UK,Sea,0,89.83,45.59,27628,407,Yes,Delivered,0,Weather,27,26,1,On Time
+EXP-1242,2025-07-21 00:00:00,2025,Qtr 3,July,24,2025-08-04 00:00:00,Grapes,Bangladesh,Sea,4233,81.75,48,15232,0,Yes,In Transit,3048,Port congestion,11,7,4,Delayed
+EXP-1243,2025-03-04 00:00:00,2025,Qtr 1,March,9,2025-03-16 00:00:00,Banana,Oman,Sea,3659,24.96,14.03,13229,248,Yes,Delivered,0,Weather,7,6,1,On Time
+EXP-1244,2025-04-30 00:00:00,2025,Qtr 2,May,2,2025-06-02 00:00:00,Onion,Germany,Sea,3521,22.82,11.99,11756,1,No,Delivered,3803,Weather,31,25,6,Delayed
+EXP-1245,2025-09-06 00:00:00,2025,Qtr 3,September,11,2025-10-08 00:00:00,Grapes,Netherlands,Sea,1602,82.92,46.03,5341,13,Yes,Delivered,0,Customs hold,27,24,3,Delayed
+EXP-1246,2025-01-01 00:00:00,2025,Qtr 1,January,3,2025-02-04 00:00:00,Mango,Netherlands,Sea,3812,83.91,43.08,13527,159,No,Delivered,5489,Port congestion,32,24,8,Delayed
+EXP-1247,2025-06-03 00:00:00,2025,Qtr 2,June,8,2025-06-18 00:00:00,Pomegranate,Saudi Arabia,Sea,9331,121.56,76.18,30611,614,Yes,Delivered,0,"",10,10,0,On Time
+EXP-1248,2025-02-10 00:00:00,2025,Qtr 1,February,14,2025-02-24 00:00:00,Onion,UAE,Sea,5992,22.11,12.21,18519,288,Yes,Delivered,0,Reefer fault,10,8,2,On Time
+EXP-1249,2025-04-01 00:00:00,2025,Qtr 2,April,3,2025-04-29 00:00:00,Pomegranate,UK,Sea,0,121.26,74.89,33294,646,No,Delivered,0,"",26,26,0,On Time
+EXP-1250,2025-07-25 00:00:00,2025,Qtr 3,July,27,2025-07-28 00:00:00,Pomegranate,Saudi Arabia,Air,746,119.59,75.4,17085,52,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1251,2025-05-10 00:00:00,2025,Qtr 2,May,13,2025-05-22 00:00:00,Banana,UAE,Sea,10209,25.44,13.53,37498,521,Yes,In Transit,0,"",9,8,1,On Time
+EXP-1252,2025-09-07 00:00:00,2025,Qtr 3,September,12,2025-09-20 00:00:00,Pomegranate,Oman,Sea,0,129.17,71.18,25938,0,Yes,Delivered,0,Weather,8,6,2,On Time
+EXP-1253,2025-12-17 00:00:00,2025,Qtr 4,December,19,2026-01-13 00:00:00,Pomegranate,Netherlands,Sea,10949,123.19,73.34,35800,762,Yes,Delivered,0,Weather,25,24,1,On Time
+EXP-1254,2025-02-05 00:00:00,2025,Qtr 1,February,7,2025-02-09 00:00:00,Banana,Russia,Air,2342,27.53,13.42,0,26,Yes,Delivered,0,"",2,2,0,On Time
+EXP-1255,2025-10-26 00:00:00,2025,Qtr 4,October,31,2025-12-01 00:00:00,Pomegranate,Russia,Sea,1179,136.69,73.9,3700,63,Yes,Delivered,0,Weather,31,28,3,Delayed
+EXP-1256,2025-05-17 00:00:00,2025,Qtr 2,May,22,2025-05-31 00:00:00,Mango,Oman,Sea,5526,89.95,46.09,16810,357,Yes,Delivered,0,"",9,6,3,Delayed
+EXP-1257,2025-07-30 00:00:00,2025,Qtr 3,August,3,2025-08-10 00:00:00,Banana,Bangladesh,Sea,9203,27.14,14.28,31228,336,Yes,Delivered,0,"",7,7,0,On Time
+EXP-1258,2025-10-31 00:00:00,2025,Qtr 4,November,4,2025-11-10 00:00:00,Pomegranate,Oman,Sea,1663,129.86,70.48,5693,37,Yes,Delivered,0,"",6,6,0,On Time
+EXP-1259,2025-08-01 00:00:00,2025,Qtr 3,August,5,2025-08-31 00:00:00,Banana,UK,Sea,11549,26.73,13.97,0,45,Yes,Delivered,0,"",26,26,0,On Time
+EXP-1260,2025-02-27 00:00:00,2025,Qtr 1,March,2,2025-03-04 00:00:00,Grapes,Netherlands,Air,528,82.1,47.71,11379,27,No,Delivered,0,"",2,2,0,On Time
+EXP-1261,2025-10-16 00:00:00,2025,Qtr 4,October,18,2025-10-24 00:00:00,Mango,Oman,Sea,9716,95.26,45.8,28378,509,Yes,Delivered,0,"",6,6,0,On Time
+EXP-1262,2025-09-02 00:00:00,2025,Qtr 3,September,5,2025-09-30 00:00:00,Pomegranate,Netherlands,Sea,2935,134.3,70.99,10057,163,Yes,Delivered,0,Weather,25,24,1,On Time
+EXP-1263,2025-07-11 00:00:00,2025,Qtr 3,July,16,2025-08-12 00:00:00,Grapes,Germany,Sea,1145,81.98,47.05,3682,4,Yes,Delivered,0,Reefer fault,27,25,2,On Time
+EXP-1264,2025-11-26 00:00:00,2025,Qtr 4,November,30,2025-12-06 00:00:00,Mango,Oman,Sea,2177,88.46,46.41,6554,203,No,Delivered,0,"",6,6,0,On Time
+EXP-1265,2025-11-21 00:00:00,2025,Qtr 4,November,24,2025-12-22 00:00:00,Banana,Russia,Sea,1069,27.39,13.33,3609,66,No,In Transit,0,"",28,28,0,On Time
+EXP-1266,2025-02-21 00:00:00,2025,Qtr 1,February,24,2025-03-03 00:00:00,Mango,Oman,Sea,7234,89.37,44.74,23784,427,Yes,Delivered,0,"",7,6,1,On Time
+EXP-1267,2025-12-16 00:00:00,2025,Qtr 4,December,20,2026-01-17 00:00:00,Pomegranate,Russia,Sea,1036,128.11,74.43,3227,64,No,Delivered,0,"",28,28,0,On Time
+EXP-1268,2025-12-24 00:00:00,2025,Qtr 4,December,26,2026-01-04 00:00:00,Grapes,Bangladesh,Sea,3780,88.63,49.83,12289,188,Yes,Delivered,0,"",9,7,2,On Time
+EXP-1269,2025-05-23 00:00:00,2025,Qtr 2,May,27,2025-06-06 00:00:00,Banana,Saudi Arabia,Sea,4215,24.76,14.31,14348,331,Yes,Delivered,0,"",10,10,0,On Time
+EXP-1270,2025-02-27 00:00:00,2025,Qtr 1,March,3,2025-03-12 00:00:00,Mango,UAE,Sea,10007,94.64,43.2,35697,500,Yes,Delivered,0,Weather,9,8,1,On Time
+EXP-1271,2025-05-01 00:00:00,2025,Qtr 2,May,3,2025-05-28 00:00:00,Banana,Germany,Sea,10471,28.18,14.49,33527,658,Yes,Delivered,0,"",25,25,0,On Time
+EXP-1272,2025-06-28 00:00:00,2025,Qtr 2,June,30,2025-07-11 00:00:00,Mango,UAE,Sea,3896,89.03,46.65,14158,271,Yes,Delivered,0,Port congestion,11,8,3,Delayed
+EXP-1273,2025-02-21 00:00:00,2025,Qtr 1,February,26,2025-03-04 00:00:00,Pomegranate,UAE,Air,434,135.37,76.07,9720,0,Yes,Delivered,391,"",6,1,5,Delayed
+EXP-1274,2025-02-18 00:00:00,2025,Qtr 1,February,21,2025-03-05 00:00:00,Pomegranate,UAE,Sea,9388,135.67,76.61,33503,655,No,Delivered,6759,Reefer fault,12,8,4,Delayed
+EXP-1275,2025-07-25 00:00:00,2025,Qtr 3,July,29,2025-08-28 00:00:00,Onion,Russia,Sea,10857,21.7,11.53,34244,536,Yes,Delivered,0,Port congestion,30,28,2,On Time
+EXP-1276,2025-09-09 00:00:00,2025,Qtr 3,September,13,2025-10-07 00:00:00,Onion,Netherlands,Sea,10709,23.62,11.71,34821,700,Yes,Delivered,0,"",24,24,0,On Time
+EXP-1277,2025-11-07 00:00:00,2025,Qtr 4,November,12,2025-11-23 00:00:00,Pomegranate,Bangladesh,Sea,3798,131.21,76.32,13154,175,No,Delivered,2735,"",11,7,4,Delayed
+EXP-1278,2025-05-22 00:00:00,2025,Qtr 2,May,26,2025-06-23 00:00:00,Mango,Russia,Sea,5331,91.06,43.37,0,341,Yes,Delivered,0,"",28,28,0,On Time
+EXP-1279,2025-05-22 00:00:00,2025,Qtr 2,May,24,2025-06-03 00:00:00,Grapes,Oman,Sea,10993,81.64,49.19,38747,397,Yes,Delivered,7915,"",10,6,4,Delayed
+EXP-1280,2025-04-13 00:00:00,2025,Qtr 2,April,16,2025-05-14 00:00:00,Grapes,Russia,Sea,7564,86.77,50.7,25306,301,Yes,Delivered,0,"",28,28,0,On Time
+EXP-1281,2025-11-04 00:00:00,2025,Qtr 4,November,6,2025-11-18 00:00:00,Grapes,Saudi Arabia,Sea,7202,83.79,49.79,22386,483,Yes,In Transit,0,"",12,10,2,On Time
+EXP-1282,2025-05-20 00:00:00,2025,Qtr 2,May,23,2025-06-22 00:00:00,Mango,Russia,Sea,6378,84.02,45.05,23404,573,No,Delivered,0,Weather,30,28,2,On Time
+EXP-1283,2025-05-20 00:00:00,2025,Qtr 2,May,24,2025-06-19 00:00:00,Pomegranate,UK,Sea,784,123.06,69.99,2552,29,Yes,Delivered,0,"",26,26,0,On Time
+EXP-1284,2025-04-19 00:00:00,2025,Qtr 2,April,21,2025-04-30 00:00:00,Onion,Bangladesh,Sea,11677,22.56,12.95,41669,274,Yes,Delivered,0,Port congestion,9,7,2,On Time
+EXP-1285,2025-10-18 00:00:00,2025,Qtr 4,October,22,2025-11-01 00:00:00,Grapes,Saudi Arabia,Sea,11110,90.76,46.45,33489,127,Yes,Delivered,0,"",10,10,0,On Time
+EXP-1286,2025-09-12 00:00:00,2025,Qtr 3,September,15,2025-09-19 00:00:00,Pomegranate,Germany,Air,2253,127.38,70.1,46533,13,Yes,Delivered,0,Weather,4,2,2,On Time
+EXP-1288,2025-12-07 00:00:00,2025,Qtr 4,December,9,2025-12-11 00:00:00,Mango,Germany,Air,1343,95.24,47.42,31287,0,No,In Transit,0,"",2,2,0,On Time
+EXP-1289,2025-07-09 00:00:00,2025,Qtr 3,July,14,2025-08-11 00:00:00,Onion,UK,Sea,7021,21.14,12.87,20785,125,Yes,In Transit,0,Customs hold,28,26,2,On Time
+EXP-1290,2025-10-21 00:00:00,2025,Qtr 4,October,26,2025-11-21 00:00:00,Onion,Netherlands,Sea,8266,21.06,12.58,29093,322,Yes,Delivered,0,Customs hold,26,24,2,On Time
+EXP-1291,2025-04-04 00:00:00,2025,Qtr 2,April,7,2025-05-04 00:00:00,Grapes,Germany,Sea,0,85.23,46.95,4939,73,Yes,Delivered,0,Reefer fault,27,25,2,On Time
+EXP-1292,2025-07-28 00:00:00,2025,Qtr 3,August,2,2025-08-29 00:00:00,Onion,UK,Sea,8398,23.34,12.94,29802,124,No,Delivered,0,Port congestion,27,26,1,On Time
+EXP-1293,2025-05-08 00:00:00,2025,Qtr 2,May,13,2025-06-08 00:00:00,Grapes,UK,Sea,10278,81.53,49.32,37808,697,Yes,Delivered,0,"",26,26,0,On Time
+EXP-1294,2025-07-25 00:00:00,2025,Qtr 3,July,29,2025-08-09 00:00:00,Onion,Bangladesh,Sea,3314,23.78,12.48,9984,122,Yes,Delivered,2386,"",11,7,4,Delayed
+EXP-1295,2025-04-12 00:00:00,2025,Qtr 2,April,15,2025-05-13 00:00:00,Pomegranate,Netherlands,Sea,6495,131.48,68.91,23503,303,No,Delivered,4676,"",28,24,4,Delayed
+EXP-1296,2025-01-21 00:00:00,2025,Qtr 1,January,24,2025-02-17 00:00:00,Mango,Netherlands,Sea,11778,86.53,45.39,41576,59,Yes,Delivered,0,"",24,24,0,On Time
+EXP-1297,2025-08-20 00:00:00,2025,Qtr 3,August,23,2025-09-18 00:00:00,Onion,Germany,Sea,0,23.5,12.08,14492,233,Yes,Delivered,0,Weather,26,25,1,On Time
+EXP-1298,2025-05-14 00:00:00,2025,Qtr 2,May,18,2025-06-16 00:00:00,Mango,Germany,Sea,3321,88.57,44.97,9735,195,Yes,Delivered,2391,Weather,29,25,4,Delayed
+EXP-1299,2025-09-30 00:00:00,2025,Qtr 4,October,3,2025-10-09 00:00:00,Banana,Oman,Sea,6665,26.32,14.26,21497,499,Yes,Delivered,0,"",6,6,0,On Time
+EXP-1300,2025-10-28 00:00:00,2025,Qtr 4,October,30,2025-11-10 00:00:00,Pomegranate,Bangladesh,Sea,1698,119.43,74.22,5647,39,Yes,Delivered,1223,Customs hold,11,7,4,Delayed
+EXP-1301,2025-02-12 00:00:00,2025,Qtr 1,February,14,2025-03-11 00:00:00,Mango,Germany,Sea,11105,83.61,43.7,35548,456,Yes,Delivered,0,"",25,25,0,On Time
+EXP-1302,2025-06-19 00:00:00,2025,Qtr 2,June,23,2025-07-21 00:00:00,Pomegranate,Russia,Sea,6821,120.78,69.59,19777,365,Yes,Delivered,0,"",28,28,0,On Time
+EXP-1303,2025-08-08 00:00:00,2025,Qtr 3,August,12,2025-09-14 00:00:00,Onion,Germany,Sea,7922,22.96,12.06,28991,471,Yes,Delivered,11408,Port congestion,33,25,8,Delayed
+EXP-1304,2025-06-03 00:00:00,2025,Qtr 2,June,8,2025-06-10 00:00:00,Pomegranate,Germany,Air,2341,119.83,77.04,52219,86,Yes,Delivered,0,"",2,2,0,On Time
+EXP-1305,2025-07-12 00:00:00,2025,Qtr 3,July,14,2025-07-17 00:00:00,Onion,Bangladesh,Air,1388,23.72,11.45,27363,61,Yes,Delivered,0,Reefer fault,3,1,2,On Time
+EXP-1306,2025-11-11 00:00:00,2025,Qtr 4,November,13,2025-11-14 00:00:00,Banana,Bangladesh,Air,2498,27.37,14.37,47999,0,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1307,2025-03-16 00:00:00,2025,Qtr 1,March,20,2025-04-01 00:00:00,Banana,Bangladesh,Sea,7139,25.95,13.46,24369,31,Yes,Delivered,6425,"",12,7,5,Delayed
+EXP-1308,2025-10-28 00:00:00,2025,Qtr 4,October,30,2025-11-27 00:00:00,Mango,Russia,Sea,628,89.12,44.65,1893,42,Yes,Delivered,0,"",28,28,0,On Time
+EXP-1309,2025-02-25 00:00:00,2025,Qtr 1,February,27,2025-03-08 00:00:00,Mango,Oman,Sea,11195,88.04,43.67,40422,523,Yes,Delivered,0,Customs hold,9,6,3,Delayed
+EXP-1310,2025-02-22 00:00:00,2025,Qtr 1,February,27,2025-03-24 00:00:00,Pomegranate,Germany,Sea,3351,123.57,73.48,9921,200,Yes,Delivered,0,"",25,25,0,On Time
+EXP-1311,2025-03-07 00:00:00,2025,Qtr 1,March,9,2025-04-02 00:00:00,Mango,Netherlands,Sea,11913,90.28,47.54,35531,1048,Yes,Delivered,0,"",24,24,0,On Time
+EXP-1312,2025-08-09 00:00:00,2025,Qtr 3,August,14,2025-09-08 00:00:00,Grapes,Germany,Sea,8665,88.48,46.01,26884,684,Yes,Delivered,0,"",25,25,0,On Time
+EXP-1313,2025-02-27 00:00:00,2025,Qtr 1,March,3,2025-03-10 00:00:00,Mango,Bangladesh,Sea,11213,90.85,46.04,39666,910,Yes,Delivered,0,"",7,7,0,On Time
+EXP-1314,2025-11-04 00:00:00,2025,Qtr 4,November,9,2025-12-11 00:00:00,Onion,Russia,Sea,8033,21.71,12.56,28464,200,Yes,Delivered,5784,Customs hold,32,28,4,Delayed
+EXP-1315,2025-02-09 00:00:00,2025,Qtr 1,February,14,2025-02-27 00:00:00,Banana,UAE,Sea,6642,27.67,14.57,20686,347,Yes,Delivered,5978,Documentation,13,8,5,Delayed
+EXP-1316,2025-03-31 00:00:00,2025,Qtr 2,April,2,2025-04-15 00:00:00,Pomegranate,Saudi Arabia,Sea,8652,132.67,72.84,26542,289,Yes,Delivered,0,Reefer fault,13,10,3,Delayed
+EXP-1317,2025-04-07 00:00:00,2025,Qtr 2,April,9,2025-04-15 00:00:00,Onion,Oman,Air,1095,21.11,11.8,22868,23,Yes,Delivered,986,Customs hold,6,1,5,Delayed
+EXP-1318,2025-09-16 00:00:00,2025,Qtr 3,September,20,2025-10-01 00:00:00,Banana,Saudi Arabia,Sea,11831,26.18,14.98,35818,645,Yes,Delivered,0,"",11,10,1,On Time
+EXP-1319,2025-12-18 00:00:00,2025,Qtr 4,December,21,2026-01-14 00:00:00,Pomegranate,Netherlands,Sea,2922,135.37,69.31,10563,251,Yes,Delivered,0,"",24,24,0,On Time
+EXP-1321,2025-05-15 00:00:00,2025,Qtr 2,May,20,2025-05-28 00:00:00,Grapes,UAE,Sea,4174,86.47,45.7,12629,362,No,Delivered,0,"",8,8,0,On Time
+EXP-1322,2025-02-04 00:00:00,2025,Qtr 1,February,9,2025-02-17 00:00:00,Pomegranate,Bangladesh,Sea,9881,130.17,70.9,0,5,Yes,Delivered,0,Reefer fault,8,7,1,On Time
+EXP-1323,2025-10-09 00:00:00,2025,Qtr 4,October,13,2025-11-09 00:00:00,Banana,Germany,Sea,3978,26.83,14.97,12110,152,No,Delivered,0,"",27,25,2,On Time
+EXP-1324,2025-05-21 00:00:00,2025,Qtr 2,May,26,2025-06-06 00:00:00,Mango,Oman,Sea,11034,88.75,44.26,32197,382,Yes,In Transit,9931,Documentation,11,6,5,Delayed
+EXP-1325,2025-12-12 00:00:00,2025,Qtr 4,December,15,2025-12-18 00:00:00,Pomegranate,Russia,Air,324,130.87,70.15,7274,0,No,Delivered,0,Weather,3,2,1,On Time
+EXP-1326,2025-05-16 00:00:00,2025,Qtr 2,May,20,2025-05-27 00:00:00,Banana,Oman,Sea,3970,25.32,14.53,12867,209,Yes,Delivered,0,Port congestion,7,6,1,On Time
+EXP-1327,2025-04-30 00:00:00,2025,Qtr 2,May,5,2025-05-09 00:00:00,Pomegranate,Netherlands,Air,2312,128.91,69.61,46008,0,Yes,Delivered,0,Reefer fault,4,2,2,On Time
+EXP-1328,2025-03-26 00:00:00,2025,Qtr 1,March,31,2025-04-07 00:00:00,Mango,Bangladesh,Sea,11355,93.65,47.68,33093,1011,Yes,Delivered,0,"",7,7,0,On Time
+EXP-1330,2025-05-02 00:00:00,2025,Qtr 2,May,4,2025-05-05 00:00:00,Onion,Oman,Air,2174,21.51,11.92,45127,78,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1331,2025-04-23 00:00:00,2025,Qtr 2,April,25,2025-05-03 00:00:00,Pomegranate,UAE,Sea,5856,130.02,74.86,17533,348,Yes,Delivered,0,"",8,8,0,On Time
+EXP-1332,2025-10-16 00:00:00,2025,Qtr 4,October,20,2025-10-24 00:00:00,Pomegranate,Oman,Air,633,137.21,74.75,14197,35,Yes,In Transit,0,Documentation,4,1,3,Delayed
+EXP-1333,2025-01-02 00:00:00,2025,Qtr 1,January,6,2025-02-02 00:00:00,Grapes,Germany,Sea,8524,82.97,45.96,26304,120,Yes,Delivered,0,"",27,25,2,On Time
+EXP-1334,2025-02-21 00:00:00,2025,Qtr 1,February,23,2025-03-26 00:00:00,Onion,Russia,Sea,8860,22.73,12.49,26899,327,Yes,Delivered,0,Documentation,31,28,3,Delayed
+EXP-1335,2025-02-03 00:00:00,2025,Qtr 1,February,7,2025-03-07 00:00:00,Grapes,UK,Sea,7156,92.44,49.65,24969,345,No,In Transit,0,Weather,28,26,2,On Time
+EXP-1336,2025-03-26 00:00:00,2025,Qtr 1,March,28,2025-03-29 00:00:00,Grapes,UAE,Air,1158,89.69,50.53,22466,47,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1337,2025-05-08 00:00:00,2025,Qtr 2,May,13,2025-05-21 00:00:00,Banana,Bangladesh,Sea,3421,27.87,14.68,10757,227,Yes,Delivered,0,Weather,8,7,1,On Time
+EXP-1338,2025-12-20 00:00:00,2025,Qtr 4,December,24,2026-01-06 00:00:00,Grapes,Saudi Arabia,Sea,2098,86.35,46.3,7130,58,Yes,Delivered,0,Reefer fault,13,10,3,Delayed
+EXP-1339,2025-02-17 00:00:00,2025,Qtr 1,February,19,2025-02-21 00:00:00,Onion,Saudi Arabia,Air,235,23.86,12.28,4880,0,No,Delivered,0,"",2,1,1,On Time
+EXP-1340,2025-11-14 00:00:00,2025,Qtr 4,November,18,2025-11-22 00:00:00,Mango,Germany,Air,889,89.84,48.43,20545,20,Yes,Delivered,0,Port congestion,4,2,2,On Time
+EXP-1341,2025-01-14 00:00:00,2025,Qtr 1,January,16,2025-02-10 00:00:00,Grapes,Germany,Sea,8259,81.3,46.09,25826,424,Yes,In Transit,0,"",25,25,0,On Time
+EXP-1342,2025-10-30 00:00:00,2025,Qtr 4,November,2,2025-11-28 00:00:00,Banana,UK,Sea,1325,28.41,13.56,4016,77,No,In Transit,0,"",26,26,0,On Time
+EXP-1343,2025-09-13 00:00:00,2025,Qtr 3,September,17,2025-10-15 00:00:00,Mango,Russia,Sea,8436,87.87,43.37,27559,400,Yes,Delivered,0,"",28,28,0,On Time
+EXP-1344,2025-02-06 00:00:00,2025,Qtr 1,February,8,2025-02-15 00:00:00,Banana,Bangladesh,Sea,886,26.34,13.46,3004,48,Yes,Delivered,0,"",7,7,0,On Time
+EXP-1345,2025-07-28 00:00:00,2025,Qtr 3,July,30,2025-08-30 00:00:00,Mango,Netherlands,Sea,8880,90.16,45.55,32439,519,Yes,Delivered,11189,"",31,24,7,Delayed
+EXP-1346,2025-06-10 00:00:00,2025,Qtr 2,June,13,2025-07-11 00:00:00,Onion,Germany,Sea,11338,22.88,11.51,33215,352,No,Delivered,0,Customs hold,28,25,3,Delayed
+EXP-1347,2025-08-10 00:00:00,2025,Qtr 3,August,13,2025-08-22 00:00:00,Grapes,Oman,Sea,9538,81.84,47.54,33097,594,Yes,Delivered,0,Documentation,9,6,3,Delayed
+EXP-1348,2025-02-21 00:00:00,2025,Qtr 1,February,26,2025-03-22 00:00:00,Pomegranate,Netherlands,Sea,5491,134.66,73.14,19534,240,Yes,Delivered,0,"",24,24,0,On Time
+EXP-1349,2025-01-10 00:00:00,2025,Qtr 1,January,13,2025-02-10 00:00:00,Pomegranate,Russia,Sea,8472,135.31,71.14,26781,282,Yes,Delivered,0,"",28,28,0,On Time
+EXP-1350,2025-05-15 00:00:00,2025,Qtr 2,May,17,2025-05-23 00:00:00,Onion,Oman,Sea,4411,23.53,12.32,14479,149,Yes,Delivered,0,"",6,6,0,On Time
+EXP-1351,2025-02-11 00:00:00,2025,Qtr 1,February,13,2025-02-15 00:00:00,Banana,Netherlands,Air,1408,26.89,14.17,30274,0,Yes,In Transit,0,"",2,2,0,On Time
+EXP-1352,2025-03-06 00:00:00,2025,Qtr 1,March,9,2025-03-20 00:00:00,Onion,Bangladesh,Sea,8170,21.99,12.48,27428,502,Yes,Delivered,5882,"",11,7,4,Delayed
+EXP-1353,2025-11-18 00:00:00,2025,Qtr 4,November,23,2025-12-01 00:00:00,Grapes,UAE,Sea,527,86.16,45.66,1587,20,No,Delivered,0,"",8,8,0,On Time
+EXP-1354,2025-01-12 00:00:00,2025,Qtr 1,January,15,2025-02-18 00:00:00,Banana,Germany,Sea,0,25.49,14.55,20734,399,Yes,Delivered,9284,Reefer fault,34,25,9,Delayed
+EXP-1355,2025-04-07 00:00:00,2025,Qtr 2,April,10,2025-04-22 00:00:00,Pomegranate,Saudi Arabia,Sea,2141,132.63,77.08,7835,79,Yes,In Transit,0,Reefer fault,12,10,2,On Time
+EXP-1356,2025-06-22 00:00:00,2025,Qtr 2,June,26,2025-07-09 00:00:00,Onion,Saudi Arabia,Sea,1766,23.89,12.77,6265,81,No,Delivered,0,Documentation,13,10,3,Delayed
+EXP-1357,2025-07-02 00:00:00,2025,Qtr 3,July,7,2025-08-04 00:00:00,Mango,Russia,Sea,10567,84.32,44.5,31566,509,Yes,Delivered,0,"",28,28,0,On Time
+EXP-1358,2025-09-15 00:00:00,2025,Qtr 3,September,17,2025-10-21 00:00:00,Mango,Russia,Sea,7630,92.3,45.11,27229,114,Yes,Delivered,8240,"",34,28,6,Delayed
+EXP-1359,2025-11-13 00:00:00,2025,Qtr 4,November,16,2025-11-18 00:00:00,Banana,Oman,Air,2206,28.54,13.75,48208,25,Yes,Delivered,0,Weather,2,1,1,On Time
+EXP-1360,2025-06-09 00:00:00,2025,Qtr 2,June,12,2025-06-21 00:00:00,Pomegranate,UAE,Sea,6962,122.27,68.78,23371,308,Yes,Delivered,0,Customs hold,9,8,1,On Time
+EXP-1361,2025-09-02 00:00:00,2025,Qtr 3,September,5,2025-10-02 00:00:00,Grapes,Germany,Sea,737,87.88,45.61,2607,8,Yes,Delivered,0,"",27,25,2,On Time
+EXP-1362,2025-04-17 00:00:00,2025,Qtr 2,April,22,2025-04-30 00:00:00,Banana,Bangladesh,Sea,11894,26.46,14.74,34449,774,Yes,Delivered,0,"",8,7,1,On Time
+EXP-1363,2025-10-13 00:00:00,2025,Qtr 4,October,16,2025-11-10 00:00:00,Grapes,Germany,Sea,1557,86.35,48.39,4871,9,Yes,Delivered,0,"",25,25,0,On Time
+EXP-1364,2025-09-06 00:00:00,2025,Qtr 3,September,9,2025-09-15 00:00:00,Banana,Oman,Sea,5209,26.9,14.1,18790,350,Yes,Delivered,0,"",6,6,0,On Time
+EXP-1365,2025-09-09 00:00:00,2025,Qtr 3,September,14,2025-10-15 00:00:00,Mango,Germany,Sea,6793,83.63,47.76,22272,86,Yes,In Transit,7336,Weather,31,25,6,Delayed
+EXP-1366,2025-03-25 00:00:00,2025,Qtr 1,March,29,2025-04-24 00:00:00,Mango,Netherlands,Sea,1985,89.07,46.09,6339,164,Yes,Delivered,0,Documentation,26,24,2,On Time
+EXP-1367,2025-07-24 00:00:00,2025,Qtr 3,July,27,2025-08-15 00:00:00,Onion,Saudi Arabia,Sea,841,24.06,12.5,2881,42,No,In Transit,1362,Port congestion,19,10,9,Delayed
+EXP-1368,2025-11-18 00:00:00,2025,Qtr 4,November,23,2025-11-29 00:00:00,Pomegranate,Oman,Sea,11669,133.1,73.28,35214,315,No,Delivered,0,"",6,6,0,On Time
+EXP-1369,2025-07-02 00:00:00,2025,Qtr 3,July,6,2025-08-04 00:00:00,Pomegranate,Russia,Sea,9693,127.83,68.86,29106,306,Yes,Delivered,0,Customs hold,29,28,1,On Time
+EXP-1370,2025-08-14 00:00:00,2025,Qtr 3,August,18,2025-08-22 00:00:00,Onion,Russia,Air,1288,21.41,11.87,25887,0,No,Delivered,0,Weather,4,2,2,On Time
+EXP-1371,2025-03-23 00:00:00,2025,Qtr 1,March,27,2025-04-22 00:00:00,Onion,UK,Sea,5638,21.28,12.73,18403,458,No,In Transit,0,"",26,26,0,On Time
+EXP-1372,2025-02-23 00:00:00,2025,Qtr 1,February,27,2025-03-09 00:00:00,Grapes,Oman,Sea,6861,92.55,49.49,24146,95,Yes,Delivered,4940,Reefer fault,10,6,4,Delayed
+EXP-1373,2025-11-22 00:00:00,2025,Qtr 4,November,25,2025-12-24 00:00:00,Banana,Germany,Sea,1372,26.58,14.82,4843,110,Yes,Delivered,988,Documentation,29,25,4,Delayed
+EXP-1375,2025-10-13 00:00:00,2025,Qtr 4,October,17,2025-11-11 00:00:00,Mango,Netherlands,Sea,7696,88.75,45.58,27799,174,Yes,Delivered,0,Customs hold,25,24,1,On Time
+EXP-1376,2025-01-22 00:00:00,2025,Qtr 1,January,25,2025-02-25 00:00:00,Banana,Russia,Sea,3864,28.59,14.88,11397,149,Yes,In Transit,0,Documentation,31,28,3,Delayed
+EXP-1377,2025-04-14 00:00:00,2025,Qtr 2,April,16,2025-05-13 00:00:00,Grapes,UK,Sea,8334,80.8,46.49,25469,212,Yes,Delivered,0,Customs hold,27,26,1,On Time
+EXP-1378,2025-05-09 00:00:00,2025,Qtr 2,May,13,2025-06-08 00:00:00,Banana,UK,Sea,2788,27.05,14.56,9401,147,Yes,Delivered,0,"",26,26,0,On Time
+EXP-1379,2025-12-14 00:00:00,2025,Qtr 4,December,16,2026-01-15 00:00:00,Mango,UK,Sea,3770,92.42,46.03,12218,125,No,Delivered,2714,Reefer fault,30,26,4,Delayed
+EXP-1380,2025-02-21 00:00:00,2025,Qtr 1,February,23,2025-03-27 00:00:00,Grapes,UK,Sea,8233,86.05,49.28,30068,204,Yes,In Transit,8892,"",32,26,6,Delayed
+EXP-1381,2025-10-17 00:00:00,2025,Qtr 4,October,21,2025-10-29 00:00:00,Pomegranate,Bangladesh,Sea,3524,122.06,68.88,10234,182,Yes,Delivered,0,Weather,8,7,1,On Time
+EXP-1382,2025-04-09 00:00:00,2025,Qtr 2,April,11,2025-05-15 00:00:00,Grapes,Russia,Sea,4525,84.69,46.87,14108,73,Yes,Delivered,4887,Port congestion,34,28,6,Delayed
+EXP-1383,2025-05-31 00:00:00,2025,Qtr 2,June,4,2025-06-06 00:00:00,Onion,Germany,Air,2244,23.84,12.46,44917,49,Yes,Delivered,0,"",2,2,0,On Time
+EXP-1384,2025-05-01 00:00:00,2025,Qtr 2,May,3,2025-06-01 00:00:00,Grapes,Russia,Sea,5327,88.54,47.45,17796,430,Yes,Delivered,0,Reefer fault,29,28,1,On Time
+EXP-1385,2025-04-26 00:00:00,2025,Qtr 2,April,29,2025-05-15 00:00:00,Pomegranate,Saudi Arabia,Sea,4792,121.96,72.38,14005,431,Yes,Delivered,5175,Customs hold,16,10,6,Delayed
+EXP-1386,2025-08-03 00:00:00,2025,Qtr 3,August,6,2025-08-07 00:00:00,Grapes,Saudi Arabia,Air,624,81.25,49.35,13809,10,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1387,2025-06-02 00:00:00,2025,Qtr 2,June,6,2025-06-14 00:00:00,Mango,UAE,Sea,11895,91.18,46.75,34493,49,Yes,Delivered,0,"",8,8,0,On Time
+EXP-1388,2025-03-28 00:00:00,2025,Qtr 2,April,1,2025-04-29 00:00:00,Grapes,Russia,Sea,2260,90.42,51.79,0,138,Yes,Delivered,0,"",28,28,0,On Time
+EXP-1389,2025-09-20 00:00:00,2025,Qtr 3,September,25,2025-10-06 00:00:00,Pomegranate,UAE,Sea,4885,128.41,76.37,15926,183,Yes,Delivered,0,Documentation,11,8,3,Delayed
+EXP-1390,2025-11-04 00:00:00,2025,Qtr 4,November,9,2025-11-19 00:00:00,Banana,Saudi Arabia,Sea,9926,28.35,14.95,34222,531,Yes,In Transit,0,"",10,10,0,On Time
+EXP-1391,2025-12-17 00:00:00,2025,Qtr 4,December,20,2025-12-22 00:00:00,Banana,Germany,Air,1878,25.52,13.64,43340,84,No,Delivered,0,"",2,2,0,On Time
+EXP-1392,2025-02-10 00:00:00,2025,Qtr 1,February,14,2025-02-15 00:00:00,Grapes,Oman,Air,1374,83.3,46.13,32290,32,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1393,2025-06-17 00:00:00,2025,Qtr 2,June,20,2025-07-18 00:00:00,Pomegranate,Russia,Sea,7757,121.85,77.65,24066,392,Yes,Delivered,0,"",28,28,0,On Time
+EXP-1394,2025-10-17 00:00:00,2025,Qtr 4,October,19,2025-11-16 00:00:00,Onion,Russia,Sea,1516,23.08,12.38,4988,41,No,Delivered,0,"",28,28,0,On Time
+EXP-1395,2025-10-22 00:00:00,2025,Qtr 4,October,25,2025-11-07 00:00:00,Banana,Saudi Arabia,Sea,8108,27.66,15.05,27920,617,Yes,In Transit,0,Customs hold,13,10,3,Delayed
+EXP-1396,2025-05-31 00:00:00,2025,Qtr 2,June,2,2025-06-29 00:00:00,Banana,UK,Sea,10115,25.2,13.94,36639,219,Yes,Delivered,0,"",27,26,1,On Time
+EXP-1397,2025-01-09 00:00:00,2025,Qtr 1,January,11,2025-01-18 00:00:00,Banana,Oman,Sea,607,27.74,14.06,2065,29,Yes,Delivered,0,Documentation,7,6,1,On Time
+EXP-1398,2025-01-28 00:00:00,2025,Qtr 1,January,31,2025-02-13 00:00:00,Banana,Saudi Arabia,Sea,679,27.3,14.45,1966,47,No,Delivered,0,Customs hold,13,10,3,Delayed
+EXP-1399,2025-02-19 00:00:00,2025,Qtr 1,February,21,2025-03-05 00:00:00,Pomegranate,Bangladesh,Sea,10166,126.77,71.02,32782,464,Yes,Delivered,9149,"",12,7,5,Delayed
+EXP-1400,2025-05-31 00:00:00,2025,Qtr 2,June,4,2025-06-10 00:00:00,Banana,Oman,Sea,10170,26.83,13.79,29543,1009,Yes,Delivered,0,"",6,6,0,On Time
+EXP-1401,2025-06-21 00:00:00,2025,Qtr 2,June,26,2025-07-14 00:00:00,Pomegranate,Saudi Arabia,Sea,7558,127,74.82,24610,438,Yes,Delivered,10884,Port congestion,18,10,8,Delayed
+EXP-1402,2025-05-09 00:00:00,2025,Qtr 2,May,13,2025-06-07 00:00:00,Onion,Netherlands,Sea,9642,23.32,12.5,32803,347,Yes,Delivered,0,Customs hold,25,24,1,On Time
+EXP-1403,2025-04-10 00:00:00,2025,Qtr 2,April,15,2025-04-25 00:00:00,Pomegranate,Bangladesh,Sea,6323,133.83,72.5,21265,370,Yes,Delivered,0,"",10,7,3,Delayed
+EXP-1404,2025-10-19 00:00:00,2025,Qtr 4,October,21,2025-10-31 00:00:00,Onion,Bangladesh,Sea,1436,21.97,12.28,4531,31,Yes,In Transit,0,Documentation,10,7,3,Delayed
+EXP-1405,2025-05-14 00:00:00,2025,Qtr 2,May,16,2025-06-13 00:00:00,Onion,Russia,Sea,2110,22.26,11.4,6279,33,Yes,Delivered,0,"",28,28,0,On Time
+EXP-1406,2025-05-09 00:00:00,2025,Qtr 2,May,13,2025-05-24 00:00:00,Banana,Saudi Arabia,Sea,729,28.5,13.37,2515,11,Yes,In Transit,0,Customs hold,11,10,1,On Time
+EXP-1407,2025-04-02 00:00:00,2025,Qtr 2,April,7,2025-05-06 00:00:00,Banana,Russia,Sea,5347,28.31,14.43,17606,345,Yes,Delivered,0,Documentation,29,28,1,On Time
+EXP-1408,2025-07-16 00:00:00,2025,Qtr 3,July,18,2025-07-21 00:00:00,Banana,Netherlands,Air,1120,26.77,13.98,25933,7,Yes,Delivered,0,Documentation,3,2,1,On Time
+EXP-1409,2025-07-16 00:00:00,2025,Qtr 3,July,18,2025-07-29 00:00:00,Mango,Oman,Sea,6565,88.7,45.07,21399,594,Yes,Delivered,5908,Weather,11,6,5,Delayed
+EXP-1410,2025-05-20 00:00:00,2025,Qtr 2,May,24,2025-06-02 00:00:00,Grapes,Bangladesh,Sea,6465,85.16,51.36,19746,134,Yes,In Transit,0,Weather,9,7,2,On Time
+EXP-1411,2025-10-26 00:00:00,2025,Qtr 4,October,28,2025-11-24 00:00:00,Banana,UK,Sea,9093,26.69,13.37,30054,157,Yes,Delivered,0,Documentation,27,26,1,On Time
+EXP-1412,2025-04-15 00:00:00,2025,Qtr 2,April,19,2025-05-03 00:00:00,Pomegranate,Oman,Sea,3530,122.23,70.19,10430,84,Yes,In Transit,5083,"",14,6,8,Delayed
+EXP-1414,2025-03-14 00:00:00,2025,Qtr 1,March,19,2025-03-30 00:00:00,Banana,UAE,Sea,1292,25.93,13.54,3831,84,Yes,Delivered,0,Weather,11,8,3,Delayed
+EXP-1415,2025-02-02 00:00:00,2025,Qtr 1,February,4,2025-03-05 00:00:00,Mango,UK,Sea,4362,85.51,45.8,13063,85,Yes,Delivered,0,Customs hold,29,26,3,Delayed
+EXP-1416,2025-11-24 00:00:00,2025,Qtr 4,November,26,2025-12-24 00:00:00,Banana,UK,Sea,1378,25.04,14.1,4513,61,Yes,Delivered,0,Documentation,28,26,2,On Time
+EXP-1417,2025-01-26 00:00:00,2025,Qtr 1,January,28,2025-02-24 00:00:00,Banana,Netherlands,Sea,3010,28.52,14.07,11054,319,Yes,Delivered,0,Reefer fault,27,24,3,Delayed
+EXP-1418,2025-03-29 00:00:00,2025,Qtr 1,March,31,2025-04-28 00:00:00,Banana,Russia,Sea,4221,25.4,14.6,13687,48,Yes,Delivered,0,"",28,28,0,On Time
+EXP-1419,2025-07-13 00:00:00,2025,Qtr 3,July,15,2025-07-25 00:00:00,Onion,Saudi Arabia,Sea,3965,22.92,11.81,11903,134,Yes,Delivered,0,"",10,10,0,On Time
+EXP-1420,2025-06-02 00:00:00,2025,Qtr 2,June,6,2025-06-10 00:00:00,Mango,Russia,Air,2338,84.76,46.97,47264,107,Yes,Delivered,0,Weather,4,2,2,On Time
+EXP-1421,2025-11-21 00:00:00,2025,Qtr 4,November,24,2025-12-21 00:00:00,Grapes,Germany,Sea,5379,86.87,51.25,18297,238,Yes,Delivered,0,"",27,25,2,On Time
+EXP-1422,2025-03-18 00:00:00,2025,Qtr 1,March,22,2025-04-17 00:00:00,Grapes,UK,Sea,4583,85.58,50.73,14348,297,Yes,Delivered,0,"",26,26,0,On Time
+EXP-1423,2025-11-29 00:00:00,2025,Qtr 4,December,3,2025-12-11 00:00:00,Mango,Netherlands,Air,1746,93.07,48.31,35213,38,Yes,Delivered,1886,Documentation,8,2,6,Delayed
+EXP-1424,2025-08-24 00:00:00,2025,Qtr 3,August,29,2025-10-01 00:00:00,Mango,Russia,Sea,6792,88.82,47.43,21153,294,No,Delivered,6113,"",33,28,5,Delayed
+EXP-1425,2025-07-31 00:00:00,2025,Qtr 3,August,2,2025-08-03 00:00:00,Grapes,Oman,Air,1232,92.35,46.73,25104,60,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1426,2025-12-26 00:00:00,2025,Qtr 4,December,28,2026-01-06 00:00:00,Onion,Bangladesh,Sea,7941,22.79,11.64,25453,261,Yes,Delivered,0,Reefer fault,9,7,2,On Time
+EXP-1427,2025-09-20 00:00:00,2025,Qtr 3,September,23,2025-09-29 00:00:00,Mango,Oman,Sea,3876,91.74,43.18,14026,184,Yes,Delivered,0,"",6,6,0,On Time
+EXP-1428,2025-07-26 00:00:00,2025,Qtr 3,July,31,2025-08-25 00:00:00,Onion,Germany,Sea,1660,22.85,12.37,5072,96,Yes,Delivered,0,"",25,25,0,On Time
+EXP-1429,2025-08-26 00:00:00,2025,Qtr 3,August,29,2025-09-22 00:00:00,Banana,Netherlands,Sea,0,27.48,14.62,26230,460,No,In Transit,0,"",24,24,0,On Time
+EXP-1430,2025-08-11 00:00:00,2025,Qtr 3,August,16,2025-09-11 00:00:00,Pomegranate,Germany,Sea,6463,123.77,73.92,21200,284,No,Delivered,0,Customs hold,26,25,1,On Time
+EXP-1431,2025-12-09 00:00:00,2025,Qtr 4,December,13,2026-01-13 00:00:00,Mango,Russia,Sea,8568,85.61,45.78,27316,186,Yes,Delivered,0,Customs hold,31,28,3,Delayed
+EXP-1432,2025-08-18 00:00:00,2025,Qtr 3,August,22,2025-09-02 00:00:00,Onion,Saudi Arabia,Sea,9681,22.58,11.43,31192,354,Yes,Delivered,0,"",11,10,1,On Time
+EXP-1433,2025-10-14 00:00:00,2025,Qtr 4,October,16,2025-10-27 00:00:00,Pomegranate,Saudi Arabia,Sea,2479,127.65,70.79,7206,102,Yes,Delivered,0,"",11,10,1,On Time
+EXP-1434,2025-01-28 00:00:00,2025,Qtr 1,January,31,2025-03-04 00:00:00,Pomegranate,Russia,Sea,0,118.87,76.9,27504,437,Yes,Delivered,6076,Port congestion,32,28,4,Delayed
+EXP-1435,2025-07-08 00:00:00,2025,Qtr 3,July,12,2025-07-22 00:00:00,Mango,Bangladesh,Sea,8147,86.89,42.86,26047,435,Yes,Delivered,0,Documentation,10,7,3,Delayed
+EXP-1436,2025-11-15 00:00:00,2025,Qtr 4,November,20,2025-11-28 00:00:00,Mango,UAE,Sea,6669,94.02,46,24519,284,Yes,Delivered,0,"",8,8,0,On Time
+EXP-1437,2025-11-20 00:00:00,2025,Qtr 4,November,25,2025-12-06 00:00:00,Pomegranate,Bangladesh,Sea,8313,135.98,75.95,28593,47,Yes,In Transit,5985,Documentation,11,7,4,Delayed
+EXP-1438,2025-12-08 00:00:00,2025,Qtr 4,December,11,2025-12-14 00:00:00,Pomegranate,Germany,Air,508,134.42,71.02,11531,13,Yes,Delivered,0,Port congestion,3,2,1,On Time
+EXP-1439,2025-03-05 00:00:00,2025,Qtr 1,March,9,2025-03-22 00:00:00,Mango,Bangladesh,Sea,8234,91.71,47.12,0,0,Yes,Delivered,8893,Documentation,13,7,6,Delayed
+EXP-1440,2025-07-13 00:00:00,2025,Qtr 3,July,16,2025-07-18 00:00:00,Onion,Saudi Arabia,Air,637,22.38,11.58,14378,2,Yes,Delivered,0,Weather,2,1,1,On Time
+EXP-1441,2025-01-26 00:00:00,2025,Qtr 1,January,29,2025-02-08 00:00:00,Mango,Saudi Arabia,Sea,4387,88.01,43.64,13272,235,Yes,Delivered,0,"",10,10,0,On Time
+EXP-1442,2025-11-16 00:00:00,2025,Qtr 4,November,18,2025-11-27 00:00:00,Pomegranate,Bangladesh,Sea,10536,119.36,75.25,32500,200,Yes,Delivered,0,Weather,9,7,2,On Time
+EXP-1443,2025-05-19 00:00:00,2025,Qtr 2,May,23,2025-06-03 00:00:00,Mango,Germany,Air,1318,89.89,45.73,30328,80,Yes,Delivered,2135,Documentation,11,2,9,Delayed
+EXP-1444,2025-04-23 00:00:00,2025,Qtr 2,April,25,2025-05-08 00:00:00,Grapes,UAE,Sea,3528,82.66,46.77,12419,82,Yes,Delivered,3175,Reefer fault,13,8,5,Delayed
+EXP-1445,2025-01-11 00:00:00,2025,Qtr 1,January,15,2025-01-16 00:00:00,Grapes,UAE,Air,2138,92.07,47.37,43540,0,No,Delivered,0,"",1,1,0,On Time
+EXP-1446,2025-04-26 00:00:00,2025,Qtr 2,April,29,2025-05-10 00:00:00,Mango,Bangladesh,Sea,8387,96.78,45.55,29476,487,No,Delivered,6039,Documentation,11,7,4,Delayed
+EXP-1447,2025-01-16 00:00:00,2025,Qtr 1,January,21,2025-02-17 00:00:00,Grapes,Germany,Sea,10585,80.84,47.82,32933,678,Yes,In Transit,0,"",27,25,2,On Time
+EXP-1448,2025-12-03 00:00:00,2025,Qtr 4,December,5,2026-01-01 00:00:00,Onion,UK,Sea,1992,22.9,11.53,6082,164,Yes,Delivered,0,Weather,27,26,1,On Time
+EXP-1449,2025-10-19 00:00:00,2025,Qtr 4,October,21,2025-10-30 00:00:00,Onion,Bangladesh,Sea,6455,23.17,12.14,21633,299,Yes,In Transit,0,Customs hold,9,7,2,On Time
+EXP-1450,2025-09-19 00:00:00,2025,Qtr 3,September,21,2025-09-29 00:00:00,Mango,Oman,Sea,11969,96.01,46.42,39771,1046,Yes,Delivered,0,Customs hold,8,6,2,On Time
+EXP-1451,2025-10-23 00:00:00,2025,Qtr 4,October,26,2025-11-05 00:00:00,Mango,UAE,Sea,9510,94.87,45.07,34500,660,No,Delivered,0,Documentation,10,8,2,On Time
+EXP-1452,2025-09-02 00:00:00,2025,Qtr 3,September,4,2025-09-28 00:00:00,Mango,Netherlands,Sea,6834,93.39,47.66,22694,459,No,Delivered,0,"",24,24,0,On Time
+EXP-1453,2025-01-25 00:00:00,2025,Qtr 1,January,27,2025-03-01 00:00:00,Banana,Russia,Sea,4215,24.8,14.23,12376,260,No,Delivered,3794,Documentation,33,28,5,Delayed
+EXP-1454,2025-09-03 00:00:00,2025,Qtr 3,September,7,2025-09-08 00:00:00,Pomegranate,UAE,Air,493,133.11,76.61,11208,0,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1455,2025-01-25 00:00:00,2025,Qtr 1,January,29,2025-01-30 00:00:00,Pomegranate,Bangladesh,Air,2499,136.6,71.34,58940,0,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1457,2025-02-12 00:00:00,2025,Qtr 1,February,14,2025-02-21 00:00:00,Banana,Oman,Sea,10613,27.52,13.66,35579,712,No,Delivered,0,Customs hold,7,6,1,On Time
+EXP-1458,2025-10-07 00:00:00,2025,Qtr 4,October,10,2025-10-17 00:00:00,Grapes,Bangladesh,Sea,801,92.42,47.49,2609,0,Yes,Delivered,0,"",7,7,0,On Time
+EXP-1459,2025-03-14 00:00:00,2025,Qtr 1,March,17,2025-04-11 00:00:00,Pomegranate,Netherlands,Sea,6686,126.98,70.09,22751,57,Yes,Delivered,0,Weather,25,24,1,On Time
+EXP-1460,2025-09-02 00:00:00,2025,Qtr 3,September,7,2025-10-09 00:00:00,Mango,UK,Sea,2305,89.78,46.23,6674,100,No,In Transit,2489,Port congestion,32,26,6,Delayed
+EXP-1461,2025-02-28 00:00:00,2025,Qtr 1,March,4,2025-03-19 00:00:00,Pomegranate,UAE,Sea,9197,123.57,75.66,31950,428,Yes,Delivered,11588,Weather,15,8,7,Delayed
+EXP-1462,2025-09-01 00:00:00,2025,Qtr 3,September,5,2025-09-07 00:00:00,Banana,Oman,Air,232,25.59,14.38,4604,0,Yes,In Transit,0,"",2,1,1,On Time
+EXP-1463,2025-03-27 00:00:00,2025,Qtr 2,April,1,2025-04-02 00:00:00,Mango,UAE,Air,527,88.51,46.12,12456,19,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1464,2025-04-22 00:00:00,2025,Qtr 2,April,25,2025-05-21 00:00:00,Grapes,UK,Sea,10030,91.94,51.29,29214,307,Yes,Delivered,0,"",26,26,0,On Time
+EXP-1465,2025-06-26 00:00:00,2025,Qtr 2,June,30,2025-07-10 00:00:00,Grapes,Saudi Arabia,Sea,6184,89.08,49.72,21977,0,Yes,Delivered,0,"",10,10,0,On Time
+EXP-1466,2025-08-30 00:00:00,2025,Qtr 3,September,3,2025-09-04 00:00:00,Mango,UAE,Air,968,89.07,44.66,22485,43,No,Delivered,0,"",1,1,0,On Time
+EXP-1467,2025-03-01 00:00:00,2025,Qtr 1,March,6,2025-03-08 00:00:00,Banana,Germany,Air,1565,25.79,14.48,31513,53,Yes,Delivered,0,"",2,2,0,On Time
+EXP-1468,2025-05-13 00:00:00,2025,Qtr 2,May,17,2025-06-16 00:00:00,Mango,Netherlands,Sea,6200,89.66,46.47,21965,0,Yes,Delivered,6696,Customs hold,30,24,6,Delayed
+EXP-1469,2025-04-11 00:00:00,2025,Qtr 2,April,13,2025-05-11 00:00:00,Mango,Germany,Sea,7584,90.53,47.73,23592,344,No,Delivered,0,Reefer fault,28,25,3,Delayed
+EXP-1470,2025-01-06 00:00:00,2025,Qtr 1,January,9,2025-01-16 00:00:00,Banana,Bangladesh,Sea,1732,27.71,13.33,5673,41,Yes,Delivered,0,"",7,7,0,On Time
+EXP-1471,2025-02-17 00:00:00,2025,Qtr 1,February,22,2025-03-01 00:00:00,Mango,Bangladesh,Sea,591,87.84,46.2,1791,32,Yes,Delivered,0,"",7,7,0,On Time
+EXP-1472,2025-08-01 00:00:00,2025,Qtr 3,August,3,2025-08-04 00:00:00,Pomegranate,Oman,Air,2218,133.06,70.7,46941,0,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1473,2025-11-03 00:00:00,2025,Qtr 4,November,5,2025-11-16 00:00:00,Grapes,Bangladesh,Sea,11163,83.74,49.04,38617,291,Yes,Delivered,8037,Reefer fault,11,7,4,Delayed
+EXP-1474,2025-11-05 00:00:00,2025,Qtr 4,November,8,2025-12-04 00:00:00,Mango,Germany,Sea,4146,95.03,43.58,12239,294,Yes,Delivered,0,Documentation,26,25,1,On Time
+EXP-1475,2025-12-23 00:00:00,2025,Qtr 4,December,25,2025-12-26 00:00:00,Onion,Bangladesh,Air,1151,21.73,12.53,23415,0,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1476,2025-03-26 00:00:00,2025,Qtr 1,March,28,2025-04-10 00:00:00,Onion,UAE,Sea,1310,23.44,12.53,4035,32,Yes,Delivered,1179,Reefer fault,13,8,5,Delayed
+EXP-1477,2025-03-29 00:00:00,2025,Qtr 2,April,3,2025-04-11 00:00:00,Grapes,Bangladesh,Sea,11971,90.38,45.83,36013,570,Yes,Delivered,0,Documentation,8,7,1,On Time
+EXP-1478,2025-02-01 00:00:00,2025,Qtr 1,February,6,2025-02-13 00:00:00,Pomegranate,Oman,Sea,7122,122.32,76.09,22586,169,Yes,Delivered,0,"",7,6,1,On Time
+EXP-1479,2025-09-02 00:00:00,2025,Qtr 3,September,7,2025-09-09 00:00:00,Onion,UAE,Air,1764,23.44,12.19,42427,40,No,In Transit,0,Port congestion,2,1,1,On Time
+EXP-1480,2025-11-03 00:00:00,2025,Qtr 4,November,5,2025-11-17 00:00:00,Onion,Oman,Sea,7903,21.6,12.93,27375,384,Yes,Delivered,8535,Customs hold,12,6,6,Delayed
+EXP-1481,2025-05-24 00:00:00,2025,Qtr 2,May,27,2025-06-02 00:00:00,Pomegranate,Oman,Sea,644,131.87,71.41,2363,29,No,Delivered,0,"",6,6,0,On Time
+EXP-1482,2025-02-07 00:00:00,2025,Qtr 1,February,12,2025-02-17 00:00:00,Banana,Bangladesh,Air,700,26.52,13.89,14346,0,Yes,Delivered,504,"",5,1,4,Delayed
+EXP-1483,2025-06-10 00:00:00,2025,Qtr 2,June,13,2025-07-11 00:00:00,Mango,UK,Sea,6900,95.47,43.39,25053,356,Yes,Delivered,0,Port congestion,28,26,2,On Time
+EXP-1484,2025-06-21 00:00:00,2025,Qtr 2,June,23,2025-07-04 00:00:00,Mango,Saudi Arabia,Sea,10268,87.9,44.34,31814,874,Yes,Delivered,0,Customs hold,11,10,1,On Time
+EXP-1485,2025-09-06 00:00:00,2025,Qtr 3,September,11,2025-09-19 00:00:00,Mango,Oman,Sea,1259,89.85,42.98,3828,70,Yes,Delivered,0,Weather,8,6,2,On Time
+EXP-1486,2025-03-11 00:00:00,2025,Qtr 1,March,13,2025-04-08 00:00:00,Grapes,Netherlands,Sea,11940,90.98,46.39,38817,247,Yes,Delivered,0,Customs hold,26,24,2,On Time
+EXP-1487,2025-11-14 00:00:00,2025,Qtr 4,November,19,2025-11-26 00:00:00,Banana,Bangladesh,Sea,5184,28.27,14.13,15576,190,Yes,Delivered,0,"",7,7,0,On Time
+EXP-1488,2025-08-19 00:00:00,2025,Qtr 3,August,24,2025-08-30 00:00:00,Pomegranate,Oman,Sea,7161,121.7,71.27,25636,243,Yes,Delivered,0,"",6,6,0,On Time
+EXP-1489,2025-02-21 00:00:00,2025,Qtr 1,February,24,2025-03-22 00:00:00,Pomegranate,UK,Sea,8297,133,75.3,24410,406,No,Delivered,0,"",26,26,0,On Time
+EXP-1490,2025-04-11 00:00:00,2025,Qtr 2,April,14,2025-05-16 00:00:00,Grapes,Russia,Sea,4500,83.87,50.14,15583,99,No,Delivered,3240,Weather,32,28,4,Delayed
+EXP-1491,2025-05-25 00:00:00,2025,Qtr 2,May,27,2025-06-29 00:00:00,Mango,Russia,Sea,5324,89.47,44.75,18637,374,Yes,Delivered,4792,Documentation,33,28,5,Delayed
+EXP-1492,2025-10-20 00:00:00,2025,Qtr 4,October,22,2025-10-30 00:00:00,Mango,Oman,Sea,2039,91.68,48.02,6145,157,Yes,Delivered,0,Reefer fault,8,6,2,On Time
+EXP-1493,2025-08-01 00:00:00,2025,Qtr 3,August,4,2025-08-14 00:00:00,Mango,UAE,Sea,5341,87.13,46.33,17291,282,Yes,Delivered,0,Customs hold,10,8,2,On Time
+EXP-1494,2025-04-01 00:00:00,2025,Qtr 2,April,4,2025-05-05 00:00:00,Pomegranate,Germany,Sea,4370,135.93,71.61,14019,117,Yes,In Transit,4720,Weather,31,25,6,Delayed
+EXP-1495,2025-09-03 00:00:00,2025,Qtr 3,September,6,2025-09-13 00:00:00,Grapes,Bangladesh,Sea,9193,83.63,50.46,31170,523,Yes,Delivered,0,"",7,7,0,On Time
+EXP-1496,2025-07-09 00:00:00,2025,Qtr 3,July,12,2025-07-13 00:00:00,Onion,Oman,Air,364,21.55,12.23,8540,0,Yes,Delivered,0,"",1,1,0,On Time
+EXP-1497,2025-07-16 00:00:00,2025,Qtr 3,July,20,2025-08-14 00:00:00,Banana,Germany,Sea,2940,26.66,14.22,8621,237,No,Delivered,0,"",25,25,0,On Time
+EXP-1498,2025-09-01 00:00:00,2025,Qtr 3,September,4,2025-09-29 00:00:00,Pomegranate,Netherlands,Sea,6334,132.05,74.43,21128,379,Yes,Delivered,0,Reefer fault,25,24,1,On Time
+EXP-1499,2025-01-03 00:00:00,2025,Qtr 1,January,6,2025-02-01 00:00:00,Mango,UK,Sea,11422,92.25,44.56,33644,525,No,Delivered,0,"",26,26,0,On Time
+EXP-1500,2025-05-24 00:00:00,2025,Qtr 2,May,29,2025-07-02 00:00:00,Grapes,Russia,Sea,11037,89.48,48.66,34602,0,Yes,In Transit,11920,Port congestion,34,28,6,Delayed
+EXP-1501,2025-04-24 00:00:00,2025,Qtr 2,April,29,2025-05-26 00:00:00,Onion,Netherlands,Sea,6274,23.4,12.08,20474,453,Yes,Delivered,0,Weather,27,24,3,Delayed
+EXP-1502,2025-06-20 00:00:00,2025,Qtr 2,June,25,2025-07-19 00:00:00,Onion,Netherlands,Sea,1029,22.34,12.3,3300,29,Yes,Delivered,0,"",24,24,0,On Time
+EXP-1503,2025-12-05 00:00:00,2025,Qtr 4,December,7,2026-01-04 00:00:00,Mango,Germany,Sea,4957,90.74,45.98,15214,279,Yes,Delivered,0,Documentation,28,25,3,Delayed
+EXP-1504,2025-05-16 00:00:00,2025,Qtr 2,May,20,2025-05-31 00:00:00,Mango,UAE,Sea,3658,89.06,47.35,11712,122,No,Delivered,0,Customs hold,11,8,3,Delayed
+EXP-1505,2025-09-03 00:00:00,2025,Qtr 3,September,5,2025-09-17 00:00:00,Banana,Oman,Sea,966,24.74,13.52,3421,62,Yes,Delivered,1043,Weather,12,6,6,Delayed
+EXP-1506,2025-08-21 00:00:00,2025,Qtr 3,August,24,2025-09-23 00:00:00,Mango,UK,Sea,10607,85.42,46.59,33899,280,Yes,Delivered,7637,"",30,26,4,Delayed
+EXP-1507,2025-09-21 00:00:00,2025,Qtr 3,September,24,2025-10-21 00:00:00,Grapes,UK,Sea,4758,86.65,49.53,14033,276,Yes,Delivered,0,Port congestion,27,26,1,On Time
+EXP-1508,2025-02-14 00:00:00,2025,Qtr 1,February,19,2025-03-17 00:00:00,Mango,Germany,Sea,3705,85.12,44.47,12968,286,Yes,Delivered,0,Reefer fault,26,25,1,On Time
+EXP-1509,2025-06-06 00:00:00,2025,Qtr 2,June,10,2025-07-08 00:00:00,Onion,Russia,Sea,4517,22.73,11.75,15121,196,Yes,Delivered,0,"",28,28,0,On Time
+EXP-1510,2025-08-04 00:00:00,2025,Qtr 3,August,6,2025-08-19 00:00:00,Onion,Bangladesh,Sea,4956,23.74,12.72,16663,235,Yes,In Transit,5352,Port congestion,13,7,6,Delayed
+EXP-1511,2025-12-26 00:00:00,2025,Qtr 4,December,31,2026-01-16 00:00:00,Onion,Saudi Arabia,Sea,7867,23.18,12.15,25439,277,Yes,In Transit,8496,Port congestion,16,10,6,Delayed
+EXP-1512,2025-09-14 00:00:00,2025,Qtr 3,September,19,2025-10-02 00:00:00,Banana,UAE,Sea,6323,28.13,14.59,19670,410,Yes,Delivered,5691,Weather,13,8,5,Delayed
+EXP-1513,2025-09-03 00:00:00,2025,Qtr 3,September,8,2025-09-09 00:00:00,Mango,Bangladesh,Air,773,96.02,44.65,16499,14,No,Delivered,0,"",1,1,0,On Time
+EXP-1514,2025-07-31 00:00:00,2025,Qtr 3,August,5,2025-08-31 00:00:00,Onion,UK,Sea,9111,21.81,12.77,29080,439,Yes,Delivered,0,"",26,26,0,On Time
+EXP-1515,2025-06-24 00:00:00,2025,Qtr 2,June,27,2025-07-05 00:00:00,Onion,UAE,Sea,8047,23.5,11.79,28053,333,Yes,Delivered,0,"",8,8,0,On Time
+EXP-1516,2025-11-12 00:00:00,2025,Qtr 4,November,16,2025-12-13 00:00:00,Grapes,UK,Sea,2267,81.43,49.31,6870,28,No,Delivered,0,Weather,27,26,1,On Time
+EXP-1517,2025-08-03 00:00:00,2025,Qtr 3,August,8,2025-08-15 00:00:00,Banana,Bangladesh,Sea,1059,27.59,13.73,3635,3,No,Delivered,0,"",7,7,0,On Time
+EXP-1518,2025-06-05 00:00:00,2025,Qtr 2,June,10,2025-07-08 00:00:00,Grapes,Russia,Sea,3119,82.77,46.59,9883,200,Yes,Delivered,0,"",28,28,0,On Time
+EXP-1519,2025-01-04 00:00:00,2025,Qtr 1,January,6,2025-02-05 00:00:00,Mango,UK,Sea,4442,91.87,43.16,12904,157,Yes,Delivered,3198,Documentation,30,26,4,Delayed
+EXP-1520,2025-05-28 00:00:00,2025,Qtr 2,May,31,2025-06-11 00:00:00,Mango,Oman,Sea,10537,95.66,48.08,32102,400,Yes,Delivered,9483,Port congestion,11,6,5,Delayed
