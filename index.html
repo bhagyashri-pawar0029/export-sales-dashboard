@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Export Sales &amp; Profitability Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+:root{--bg:#f1f4f2;--card:#fff;--ink:#12261d;--mut:#5d6f66;--line:#d9e1dc;--green:#1d6b4a;--mango:#e08a00;--plum:#a23b72;--sky:#2f7fb5}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1a15;--card:#15251d;--ink:#e8f1ec;--mut:#98ada3;--line:#27402f;--green:#4fc08d;--mango:#f2a93b;--plum:#d96aa0;--sky:#6bb4e6}}
+:root[data-theme=dark]{--bg:#0e1a15;--card:#15251d;--ink:#e8f1ec;--mut:#98ada3;--line:#27402f;--green:#4fc08d;--mango:#f2a93b;--plum:#d96aa0;--sky:#6bb4e6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 14px/1.45 Manrope,system-ui,Arial,sans-serif}
+.wrap{max-width:1400px;margin:0 auto;padding:18px}
+header{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:flex-end;margin-bottom:14px}
+h1{margin:0;font-size:26px;font-weight:800;letter-spacing:-.4px}
+.sub{color:var(--mut);margin-top:2px}
+.status{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:var(--mut);font-size:12px}
+.pulse{width:9px;height:9px;border-radius:50%;background:var(--green);animation:p 1.8s infinite}
+.pulse.off{background:var(--plum);animation:none}
+@keyframes p{50%{opacity:.25}}
+@media(prefers-reduced-motion:reduce){.pulse{animation:none}}
+button,select{font:500 13px Manrope,system-ui,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 11px}
+button{cursor:pointer}button:hover,select:hover{border-color:var(--green)}
+button:focus-visible,select:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;margin-bottom:14px}
+.filters label{display:block;font-size:12px;color:var(--mut);margin-bottom:3px}
+.kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-bottom:12px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi:first-child{grid-column:span 2;background:var(--green);border-color:var(--green);color:#fff}
+.kpi:first-child .l,.kpi:first-child .s{color:#d7efe3}
+.kpi:first-child .v{font-size:34px}
+.l{color:var(--mut);font-size:12px}.v{font-size:24px;font-weight:800;margin:2px 0}.s{color:var(--mut);font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;min-width:0}
+.card.w2{grid-column:span 2}
+h2{margin:0 0 2px;font-size:15px;font-weight:700}
+.hint{color:var(--mut);font-size:12px;margin-bottom:8px}
+.ch{position:relative;height:250px}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13px;white-space:nowrap}
+th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line)}
+th{color:var(--mut);font-weight:500;font-size:12px}
+.tag{padding:2px 8px;border-radius:99px;font-size:12px;font-weight:700}
+.tag.d{background:color-mix(in srgb,var(--plum) 18%,transparent);color:var(--plum)}
+.tag.o{background:color-mix(in srgb,var(--green) 18%,transparent);color:var(--green)}
+footer{color:var(--mut);font-size:12px;margin-top:14px}
+#err{display:none;background:color-mix(in srgb,var(--plum) 14%,var(--card));border:1px solid var(--plum);border-radius:10px;padding:12px;margin-bottom:12px}
+@media(max-width:1000px){.kpis{grid-template-columns:repeat(3,1fr)}.kpi:first-child{grid-column:span 3}.grid{grid-template-columns:1fr 1fr}.card.w2{grid-column:span 2}}
+@media(max-width:650px){.kpis{grid-template-columns:1fr 1fr}.kpi:first-child{grid-column:span 2}.grid{grid-template-columns:1fr}.card.w2{grid-column:span 1}h1{font-size:21px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div>
+    <h1>Export Sales &amp; Profitability Dashboard</h1>
+    <div class="sub">Horticulture exports, 2025 &middot; amounts in INR &middot; built by Bhagyashri Satish Pawar</div>
+  </div>
+  <div class="status">
+    <span class="pulse" id="pulse"></span><span id="stat">Loading data&hellip;</span>
+    <button id="refresh" type="button">Refresh now</button>
+    <label class="up"><button id="upbtn" type="button">Load CSV</button><input id="file" type="file" accept=".csv" hidden></label>
+    <button id="theme" type="button">Light / Dark</button>
+  </div>
+</header>
+
+<div id="err"></div>
+
+<div class="filters">
+  <div><label for="fC">Country</label><select id="fC"></select></div>
+  <div><label for="fP">Product</label><select id="fP"></select></div>
+  <div><label for="fM">Transport mode</label><select id="fM"></select></div>
+  <div><label for="fD">Delivery</label><select id="fD"><option>All</option><option>On Time</option><option>Delayed</option></select></div>
+  <button id="reset" type="button">Reset filters</button>
+</div>
+
+<section class="kpis" aria-label="Key figures">
+  <div class="kpi"><div class="l">Net profit</div><div class="v" id="k1">-</div><div class="s" id="s1"></div></div>
+  <div class="kpi"><div class="l">Revenue</div><div class="v" id="k2">-</div><div class="s" id="s2"></div></div>
+  <div class="kpi"><div class="l">Profit margin</div><div class="v" id="k3">-</div><div class="s">net profit / revenue</div></div>
+  <div class="kpi"><div class="l">On-time delivery</div><div class="v" id="k4">-</div><div class="s" id="s4"></div></div>
+  <div class="kpi"><div class="l">Wastage</div><div class="v" id="k5">-</div><div class="s" id="s5"></div></div>
+</section>
+
+<section class="grid">
+  <div class="card w2"><h2>Revenue and net profit by month</h2><div class="hint">Order date, in &#8377; lakh</div><div class="ch"><canvas id="c1"></canvas></div></div>
+  <div class="card"><h2>Net profit margin by product</h2><div class="hint">Which fruit earns the most per rupee sold</div><div class="ch"><canvas id="c2"></canvas></div></div>
+  <div class="card w2"><h2>Net profit by country</h2><div class="hint">Click a bar to filter the whole page</div><div class="ch"><canvas id="c3"></canvas></div></div>
+  <div class="card"><h2>Air vs sea</h2><div class="hint">Share of shipments</div><div class="ch"><canvas id="c4"></canvas></div></div>
+  <div class="card" style="grid-column:1/-1"><h2>Most delayed shipments</h2><div class="hint">Delay = actual transit days minus the expected days for that country and mode; over 2 days counts as delayed</div>
+    <div class="tw"><table><thead><tr><th>Shipment</th><th>Country</th><th>Product</th><th>Mode</th><th>Delay (days)</th><th>Reason</th><th>Penalty</th><th>Status</th></tr></thead><tbody id="tb"></tbody></table></div></div>
+</section>
+<footer>Data file: data/export_sales_clean.csv. Net profit = revenue &minus; product cost &minus; freight &minus; delay penalty. The page re-reads the data file every 60 seconds, so editing the CSV on GitHub updates this dashboard.</footer>
+</div>
+
+<script>
+const CSV='data/export_sales_clean.csv',EVERY=60000,DELAY_LIMIT=2;
+const NUM=['Qty_Kg','Selling_Price_Per_Kg','Cost_Per_Kg','Freight_Cost_INR','Wasted_Kg','Delay_Penalty_INR','Transit_Days','Expected_Days','Delay_Days'];
+const $=id=>document.getElementById(id);
+let rows=[],ch={},timer;
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const inr=v=>{const a=Math.abs(v),s=v<0?'-':'';return a>=1e7?s+'\u20B9'+(a/1e7).toFixed(2)+' Cr':a>=1e5?s+'\u20B9'+(a/1e5).toFixed(1)+' L':s+'\u20B9'+Math.round(a).toLocaleString('en-IN')};
+const pct=v=>isFinite(v)?(v*100).toFixed(1)+'%':'-';
+
+function monthOf(s){
+  const a=/^(\d{4})-(\d{1,2})/.exec(s);if(a)return +a[2]-1;
+  const b=/^(\d{1,2})[-\/. ](\d{1,2})[-\/. ]\d{4}/.exec(s);if(b)return +b[2]-1;
+  const d=new Date(s);return isNaN(d)?0:d.getMonth()}
+function parseCSV(t){
+  const out=[];let r=[],f='',q=false;
+  for(let i=0;i<t.length;i++){const c=t[i];
+    if(q){if(c==='"'&&t[i+1]==='"'){f+='"';i++}else if(c==='"')q=false;else f+=c}
+    else if(c==='"')q=true;else if(c===','){r.push(f);f=''}
+    else if(c==='\n'||c==='\r'){if(c==='\r'&&t[i+1]==='\n')i++;r.push(f);f='';if(r.length>1||r[0]!=='')out.push(r);r=[]}
+    else f+=c}
+  if(f!==''||r.length){r.push(f);out.push(r)}
+  const h=out.shift().map(s=>s.trim());
+  return out.map(a=>{const o={};h.forEach((k,i)=>o[k]=(a[i]||'').trim());NUM.forEach(k=>o[k]=parseFloat(o[k])||0);
+    o.rev=o.Qty_Kg*o.Selling_Price_Per_Kg;o.cost=o.Qty_Kg*o.Cost_Per_Kg;
+    o.profit=o.rev-o.cost-o.Freight_Cost_INR-o.Delay_Penalty_INR;
+    o.delayed=o.Delay_Days>DELAY_LIMIT;o.month=monthOf(o.Order_Date);return o})
+}
+function setStatus(ok,msg){$('pulse').className='pulse'+(ok?'':' off');$('stat').textContent=msg}
+function showErr(m){const e=$('err');e.style.display=m?'block':'none';e.innerHTML=m||''}
+
+async function load(){
+  try{
+    const r=await fetch(CSV+'?t='+Date.now(),{cache:'no-store'});
+    if(!r.ok)throw new Error('HTTP '+r.status);
+    ingest(await r.text());
+    setStatus(true,'Live \u00B7 updated '+new Date().toLocaleTimeString('en-IN'));showErr('');
+  }catch(e){
+    setStatus(false,'Offline');
+    if(!rows.length)showErr('<b>Could not load data/export_sales_clean.csv.</b> Check that the file is in a <code>data</code> folder in your repo, or press <b>Load CSV</b> and choose the file from your computer. (Opening index.html by double-click also blocks loading, so use the GitHub Pages link or press Load CSV.)');
+  }
+}
+function ingest(text){rows=parseCSV(text);fillFilters();render()}
+
+function fillFilters(){
+  const cfg=[['fC','Country'],['fP','Product'],['fM','Transport_Mode']];
+  cfg.forEach(([id,k])=>{const s=$(id),cur=s.value||'All';
+    const vals=[...new Set(rows.map(r=>r[k]))].sort();
+    s.innerHTML='<option>All</option>'+vals.map(v=>`<option>${v}</option>`).join('');
+    s.value=vals.includes(cur)?cur:'All'})
+}
+function filtered(){
+  const c=$('fC').value,p=$('fP').value,m=$('fM').value,d=$('fD').value;
+  return rows.filter(r=>(c==='All'||r.Country===c)&&(p==='All'||r.Product===p)&&(m==='All'||r.Transport_Mode===m)&&
+    (d==='All'||(d==='Delayed')===r.delayed))
+}
+const sum=(a,f)=>a.reduce((s,r)=>s+f(r),0);
+function group(a,key,fn){const m={};a.forEach(r=>{(m[r[key]]=m[r[key]]||[]).push(r)});return Object.entries(m).map(([k,v])=>[k,fn(v)])}
+
+function render(){
+  const f=filtered(),rev=sum(f,r=>r.rev),pr=sum(f,r=>r.profit),n=f.length,late=f.filter(r=>r.delayed).length;
+  const waste=sum(f,r=>r.Wasted_Kg),qty=sum(f,r=>r.Qty_Kg);
+  $('k1').textContent=inr(pr);$('s1').textContent=n+' shipments';
+  $('k2').textContent=inr(rev);$('s2').textContent='cost '+inr(sum(f,r=>r.cost));
+  $('k3').textContent=pct(pr/rev);
+  $('k4').textContent=pct((n-late)/n);$('s4').textContent=late+' delayed';
+  $('k5').textContent=pct(waste/qty);$('s5').textContent=Math.round(waste).toLocaleString('en-IN')+' kg lost';
+  draw(f);
+  const top=[...f].filter(r=>r.delayed).sort((a,b)=>b.Delay_Days-a.Delay_Days).slice(0,10);
+  $('tb').innerHTML=top.length?top.map(r=>`<tr><td>${r.Shipment_ID}</td><td>${r.Country}</td><td>${r.Product}</td><td>${r.Transport_Mode}</td><td>${r.Delay_Days}</td><td>${r.Delay_Reason||'-'}</td><td>${inr(r.Delay_Penalty_INR)}</td><td><span class="tag d">Delayed</span></td></tr>`).join(''):'<tr><td colspan="8">No delayed shipments for this selection.</td></tr>';
+}
+function make(id,cfg){if(ch[id])ch[id].destroy();ch[id]=new Chart($(id),cfg)}
+function draw(f){
+  const ink=css('--mut'),line=css('--line'),G=css('--green'),M=css('--mango'),P=css('--plum'),S=css('--sky');
+  Chart.defaults.font.family='Manrope,system-ui,sans-serif';Chart.defaults.color=ink;
+  const base={responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{boxWidth:12}}}};
+  const sc={x:{grid:{display:false}},y:{grid:{color:line},border:{display:false}}};
+  const mn=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const mr=mn.map((_,i)=>f.filter(r=>r.month===i));
+  make('c1',{type:'bar',data:{labels:mn,datasets:[
+    {label:'Revenue (L)',data:mr.map(a=>sum(a,r=>r.rev)/1e5),backgroundColor:G,borderRadius:4},
+    {label:'Net profit (L)',data:mr.map(a=>sum(a,r=>r.profit)/1e5),backgroundColor:M,borderRadius:4}]},
+    options:{...base,scales:sc}});
+  const pm=group(f,'Product',a=>sum(a,r=>r.profit)/sum(a,r=>r.rev)*100).sort((a,b)=>b[1]-a[1]);
+  make('c2',{type:'bar',data:{labels:pm.map(x=>x[0]),datasets:[{label:'Margin %',data:pm.map(x=>+x[1].toFixed(1)),backgroundColor:S,borderRadius:4}]},
+    options:{...base,indexAxis:'y',plugins:{legend:{display:false}},scales:{x:{grid:{color:line},ticks:{callback:v=>v+'%'}},y:{grid:{display:false}}}}});
+  const cp=group(f,'Country',a=>sum(a,r=>r.profit)/1e5).sort((a,b)=>b[1]-a[1]);
+  make('c3',{type:'bar',data:{labels:cp.map(x=>x[0]),datasets:[{label:'Net profit (L)',data:cp.map(x=>+x[1].toFixed(1)),backgroundColor:cp.map(x=>x[1]<0?P:G),borderRadius:4}]},
+    options:{...base,plugins:{legend:{display:false}},scales:sc,
+      onClick:(e,el)=>{if(el.length){$('fC').value=cp[el[0].index][0];render()}}}});
+  const md=group(f,'Transport_Mode',a=>a.length);
+  make('c4',{type:'doughnut',data:{labels:md.map(x=>x[0]),datasets:[{data:md.map(x=>x[1]),backgroundColor:[S,M],borderColor:css('--card'),borderWidth:3}]},
+    options:{...base,cutout:'62%',plugins:{legend:{position:'bottom'}}}});
+}
+
+['fC','fP','fM','fD'].forEach(id=>$(id).addEventListener('change',render));
+$('reset').onclick=()=>{['fC','fP','fM','fD'].forEach(id=>$(id).value='All');render()};
+$('refresh').onclick=load;
+$('upbtn').onclick=()=>$('file').click();
+$('file').onchange=e=>{const f=e.target.files[0];if(!f)return;const rd=new FileReader();
+  rd.onload=()=>{clearInterval(timer);ingest(rd.result);showErr('');setStatus(true,'Showing file: '+f.name)};rd.readAsText(f)};
+$('theme').onclick=()=>{const d=document.documentElement,dark=getComputedStyle(d).getPropertyValue('--bg').trim()==='#0e1a15';
+  d.setAttribute('data-theme',dark?'light':'dark');if(rows.length)render()};
+load();timer=setInterval(load,EVERY);
+</script>
+</body>
+</html>
