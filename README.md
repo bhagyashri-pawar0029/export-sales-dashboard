@@ -38,4 +38,4 @@ Synthetic practice dataset, not real company data. Rows with missing quantity or
 ## Tools
 Power BI, Power Query, DAX, HTML, JavaScript, Chart.js, GitHub Pages. The web page was built with AI assistance (Claude).
 
-**Author:** Bhagyashri Satish Pawar, B.Voc. Agri Business Management
+**Author:** Bhagyashri Satish Pawar, B.Voc. Agri Business Management student.
